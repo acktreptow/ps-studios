@@ -34,15 +34,19 @@ function PolyphonyDigitalPage(): JSX.Element {
           <Paragraph>
             Created internally by auteur Kazunori Yamauchi in 1998, Polyphony
             Digital (formerly Polys Entertainment) are a Tokyo-based studio that
-            develop PlayStation&#39;s best-selling IP, the Gran Turismo sim
-            racing series, which has sold over 100 million units.
+            began with PS1&#39;s cartoony Motor Toon Grand Prix kart racing
+            series. They then moved on to develop PlayStation&#39;s best-selling
+            IP, the Gran Turismo sim racing series, which has sold over 100
+            million units across its 14 entries.
           </Paragraph>
           <Paragraph marginBottom={8}>
-            At least one GT game has shipped on every PlayStation console. For
-            PS5, that&#39;s 2022&#39;s critically and commercially acclaimed
-            Gran Turismo 7, which is not only seen as the superior competitor to
-            Xbox&#39;s (now on ice) Forza Motorsport, but is also viewed as a
-            premier PSVR2 experience.
+            At least 1 mainline title has shipped on every PlayStation console,
+            plus 1 entry on PSP (0 on PS Vita). For PS5, that&#39;s 2022&#39;s
+            critically and commercially acclaimed Gran Turismo 7, which is not
+            only seen as the superior competitor to Xbox&#39;s (now on ice)
+            Forza Motorsport, but is also viewed as a premier PSVR2 experience.
+            GT7 has sold around 13 million copies, with over 1 million units
+            sold in 2026 alone, 4 years after launch.
           </Paragraph>
         </div>
         <div>

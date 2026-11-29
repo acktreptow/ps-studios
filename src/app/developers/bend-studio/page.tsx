@@ -28,17 +28,26 @@ function BendStudioPage(): JSX.Element {
       <SubTitle subtitle="History" />
       <Paragraph>
         Founded in 1992, Bend Studio (formerly Blank, Berlyn & Co. and Eidetic)
-        are an Oregon-based developer Sony acquired in 2000. While they&#39;re
-        best known for the Syphon Filter shooter series on PS1, PS2, and PSP,
-        they&#39;ve also developed spin-off games from IP created at other
-        first-party studios, like Uncharted: Golden Abyss (Naughty Dog) and
-        Resistance: Retribution (Insomniac).
+        are an Oregon-based developer Sony acquired in 2000. While they
+        developed a few games beforehand, including 1996&#39;s notorious
+        platformer Bubsy 3D on PS1, they&#39;re best known for the Syphon Filter
+        IP. This shooter series sold around 6 million units across its PS1, PS2,
+        and PSP entries from 1999-2007, to mostly positive critical reception.
+      </Paragraph>
+      <Paragraph>
+        After Syphon Filter, Bend developed spin-off games from IP created at
+        other PS studios. These include 2009&#39;s Resistance: Retribution
+        (Insomniac) on PSP and 2011&#39;s Uncharted: Golden Abyss (Naughty Dog),
+        which is PS Vita&#39;s highest-selling title at around 1.5 million
+        units.
       </Paragraph>
       <Paragraph marginBottom={8}>
-        Bend&#39;s most recent game is 2019&#39;s action-adventure Days Gone on
-        PS4, which got remastered on PS5 in April 2025. This native PS5
-        re-release includes resolution and framerate upgrades, a new horde mode,
-        and other smaller additions like a PS5 trophy list.
+        It would then be around 8 years before Bend shipped their next title -
+        2019&#39;s action-adventure Days Gone on PS4. This original IP is also
+        Bend&#39;s most recent game. Though, it was remastered on PS5 in April
+        2025. This native PS5 re-release includes resolution and framerate
+        upgrades, a new horde mode, and other smaller additions like a PS5
+        trophy list.
       </Paragraph>
       <ImageSection flexOnMdScreens={false}>
         <div>

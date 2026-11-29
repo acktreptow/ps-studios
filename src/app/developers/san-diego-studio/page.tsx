@@ -34,8 +34,8 @@ function SanDiegoStudioPage(): JSX.Element {
         in 2006 for PS2 and PSP, is the only series SDS now work on (the last 2
         non-MLB titles where SDS were the sole/primary developer were 2012&#39;s
         ModNation Racers: Road Trip on PS Vita and 2016&#39;s Kill Strain on
-        PS4). As a result, 6 MLB titles have come to PS5 since 2021, with all of them
-        shipping in the same March/April window.
+        PS4). As a result, 6 MLB titles have come to PS5 since 2021, with all of
+        them shipping in the same March/April window.
       </Paragraph>
       <Paragraph>
         While SDS continue to exclusively work on the series and have provided
@@ -72,18 +72,28 @@ function SanDiegoStudioPage(): JSX.Element {
             to migrate to another platform ecosystem.
           </Paragraph>
           <Paragraph>
-            Regarding SDS developing non-MLB titles, they haven&#39;t done so as
-            the lead developer since 2016&#39;s Kill Strain on PS4. It&#39;s
-            therefore unlikely that SDS are working on something new, especially
-            considering rising development costs and other external economic
-            factors.
+            Regarding non-MLB titles, SDS haven&#39;t shipped one as lead developer since the aforementioned Kill Strain. Their last
+            co-developed titles were also just a little later, in 2017, with
+            PS4&#39;s Drawn to Death and PSVR&#39;s Starblood Arena. All 3
+            titles were very small in scope, yet still failed critically and
+            commercially. It&#39;s therefore unlikely that SDS are working on
+            something new, especially considering rising development costs and
+            other external economic factors.
           </Paragraph>
-          <Paragraph marginBottom={8}>
+          <Paragraph>
             Consequently, SDS will likely just continue with MLB during the PS5
             era, with the next big change likely being a move from Switch to
             Switch 2 for MLB 27. SDS also recently launched a standalone F2P
             mobile version worth keeping an eye on, but it won&#39;t impact
             their PS5 plans.
+          </Paragraph>
+          <Paragraph marginBottom={8}>
+            After all, MLB 26 is the lowest-rated PS5 entry for myriad
+            issues. This was to the point that SDS brought back Tech Tests,
+            for the first time since MLB 23, to get necessary community feedback
+            before MLB 27 ships. Getting the mainline series back
+            on track has to be the focus before SDS also start shipping
+            on PS6 with MLB 28.
           </Paragraph>
         </div>
         <div>

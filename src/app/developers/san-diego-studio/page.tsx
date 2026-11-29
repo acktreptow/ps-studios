@@ -31,11 +31,11 @@ function SanDiegoStudioPage(): JSX.Element {
       <Paragraph>
         Founded in 2001, San Diego Studio are the first-party studio responsible
         for the MLB: The Show series. This annualized baseball IP, which began
-        in 2006 for PS2 and PSP, is the only series SDS now work on (their last 2
-        non-MLB titles were 2012&#39;s ModNation Racers: Road Trip on PS Vita
-        and 2016&#39;s Kill Strain on PS4). As a result, 6 MLB titles have
-        come to PS5 since 2021, all of them shipping in the same
-        March/April window.
+        in 2006 for PS2 and PSP, is the only series SDS now work on (the last 2
+        non-MLB titles where SDS were the sole/primary developer were 2012&#39;s
+        ModNation Racers: Road Trip on PS Vita and 2016&#39;s Kill Strain on
+        PS4). As a result, 6 MLB titles have come to PS5 since 2021, with all of them
+        shipping in the same March/April window.
       </Paragraph>
       <Paragraph>
         While SDS continue to exclusively work on the series and have provided

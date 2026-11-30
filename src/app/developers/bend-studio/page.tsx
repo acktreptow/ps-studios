@@ -53,9 +53,9 @@ function BendStudioPage(): JSX.Element {
         <div>
           <SubTitle subtitle="My Analysis & Predictions" />
           <Paragraph>
-            Despite DG shipping over 6 years ago, we don&#39;t even have a name
-            for Bend&#39;s next game due to a very long string of bad luck and
-            incompetence:
+            Despite DG shipping around 7 years ago, we don&#39;t even have a
+            name for Bend&#39;s next game due to a very long string of bad luck
+            and mismanagement:
           </Paragraph>
           <List>
             <li>
@@ -67,8 +67,8 @@ function BendStudioPage(): JSX.Element {
               creative director leaving.
             </li>
             <li>
-              Bend&#39;s new leadership then greenlit a live-service game based
-              on an original IP.
+              Bend&#39;s new leadership then greenlit a live-service original IP
+              (project &#39;Mirror Pond&#39;).
             </li>
             <li>
               That game was then cancelled in January 2025, likely due to
@@ -76,19 +76,28 @@ function BendStudioPage(): JSX.Element {
             </li>
           </List>
           <Paragraph>
-            Fortunately, much of DG&#39;s criticism comes from those who lost
-            the power struggle. Between that, Sony&#39;s increased reluctance in
-            live services, DG getting a remaster, and the more positive general
-            consensus around the IP in 2026, there&#39;s a better chance DG2 is
-            greenlit than in recent years, which is the best-case scenario.
+            Fortunately, even with the 2025 cancellation, it&#39;s rumored that
+            Bend&#39;s next game is set to be revealed and released in 2027.
+            It&#39;s also not a Days Gone sequel and features co-op elements,
+            but isn&#39;t a live-service. Given this info, 2027 seems more
+            feasible as Mirror Pond assets could be reused for this potentially
+            new IP.
+          </Paragraph>
+          <Paragraph>
+            Regarding DG, much of its criticism comes from those who lost the
+            power struggle. Between that, Sony&#39;s increased reluctance in
+            live services, DG getting a remaster, and the much more positive
+            general consensus around the IP over the years, there&#39;s a better
+            chance DG2 is also eventually greenlit, especially if this rumored
+            2027 title does well.
           </Paragraph>
           <Paragraph marginBottom={8}>
-            The worst-case scenario is Bend&#39;s closure, which is more likely
-            given they&#39;ve shipped 1 game in 15 years that came with a lot of
-            controversy. They&#39;re also years away from shipping a second. At
-            the very least, don&#39;t expect a new Bend title until PS6, making
-            the PS5 a truly wasted generation for them due to former leadership
-            and Sony&#39;s poor live service execution.
+            DG2 would now be a PS6 title, though, meaning the PS5 generation has
+            still mostly been wasted due to former leadership and Sony&#39;s
+            poor live service execution. At the very least, Bend should survive
+            closure, which is a better outcome than many thought considering
+            they&#39;ve shipped 1 game in 15 years that came with a lot of
+            controversy.
           </Paragraph>
         </div>
         <div className="md:flex md:flex-col md:items-center">

@@ -81,9 +81,9 @@ function FirespritePage(): JSX.Element {
             very good chance that UD2 fails critically and/or commercially. If
             either were to happen, not only would this solidify Firesprite&#39;s
             track record on PS5 as a failure, but it may well be the final nail
-            in the coffin for a studio that haven&#39;t shown any reason why their
-            fortunes will change on the upcoming PS6, making closure a logical
-            outcome.
+            in the coffin for a studio that haven&#39;t shown any reason why
+            their fortunes will change on the upcoming PS6, making closure a
+            logical outcome.
           </Paragraph>
         </div>
         <div className="md:flex md:flex-col md:items-center">

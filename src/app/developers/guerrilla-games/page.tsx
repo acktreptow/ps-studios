@@ -29,25 +29,38 @@ function GuerrillaGamesPage(): JSX.Element {
       />
       <SubTitle subtitle="History" />
       <Paragraph>
-        Founded in 2000, Guerrilla Games are known for their FPS Killzone and
-        action RPG Horizon IPs. Sony acquired the Amsterdam studio just 1 year
-        after the first Killzone released on PS2 in 2004, making them one of the
+        Founded in 2000, Guerrilla Games were initially known for their FPS
+        Killzone IP. The first Killzone shipped in 2004 for PS2, just 2 months
+        after their debut title Shellshock: Nam &#39;67 for PS2, Xbox, and PC.
+        Shellshock was also Guerrilla&#39;s only multiplatform game, as Sony
+        acquired the Amsterdam studio just 1 year later, making them one of the
         oldest PlayStation developers.
       </Paragraph>
       <Paragraph>
-        On PS5, Guerrilla have released Horizon Forbidden West in 2022, which
-        quickly sold 10+ million copies in part because it also came to PS4.
-        They also co-developed 2023&#39;s VR action-adventure Horizon Call of
-        the Mountain and 2024&#39;s remaster of Horizon Zero Dawn with fellow PS
-        Studios Firesprite and Nixxes respectively. Finally, Guerrilla partnered
-        with Studio Gobo on 2024&#39;s family-focused Lego Horizon Adventures,
-        but as they&#39;re not a PS Studio, LHA is included on this page.
+        Guerrilla then made 4 more Killzone titles across PSP, PS3, and PS4,
+        before pivoting to the action RPG Horizon IP they&#39;re now most known
+        for, with 2017&#39;s Horizon Zero Dawn for PS4. This pivot was
+        immediately successful - HZD&#39;s 24+ million copies sold is roughly 3x
+        more than the entire Killzone IP combined. HZD&#39;s Metacritic is also
+        higher than every Killzone except Killzone 2.
+      </Paragraph>
+      <Paragraph>
+        On PS5, Guerrilla have only released Horizon Forbidden West in 2022.
+        This direct sequel to HZD quickly sold 10+ million copies as it also
+        came to PS4, though its well-received Burning Shores DLC in 2023 was PS5
+        exclusive. Guerrilla also supported 2023&#39;s VR action-adventure
+        Horizon Call of the Mountain and 2024&#39;s HZD remaster, which were
+        primarily developed by PS Studios Firesprite and Nixxes respectively.
+        Finally, Guerrilla worked with Studio Gobo on 2024&#39;s Lego Horizon
+        Adventures, but as Gobo aren&#39;t a PS Studio, LHA is included on this
+        page. Unfortunately, these VR and Lego spinoffs received mediocre
+        critical reception and sold very poorly.
       </Paragraph>
       <Paragraph marginBottom={8}>
-        Outside of these collaborations and 2023&#39;s PS5-exclusive Burning
-        Shores DLC for HFW, Guerrilla stayed silent until announcing Horizon
-        Hunters Gathering in 2026. This live-service co-op title faces an uphill
-        battle to win over the hardcore PS5 base that was hoping for Horizon 3.
+        Outside of these collaborations, Guerrilla stayed silent until 2026,
+        when they announced Horizon Hunters Gathering. This (then live-service)
+        co-op title now faces an uphill battle to win over the hardcore PS5 base
+        that was expecting Horizon 3.
       </Paragraph>
       <ImageSection flexOnMdScreens={false}>
         <div>

@@ -28,20 +28,19 @@ function BungiePage(): JSX.Element {
       <SubTitle subtitle="History" />
       <Paragraph>
         Founded in 1991, Bungie are a Washington-based studio with a unique
-        history. They were part of PS Studios&#39; main rival, Microsoft
-        Studios, for most of the 2000s and created Xbox&#39;s flagship IP, Halo.
-        Then in the 2010s, they worked with Activision on the Destiny IP,
-        releasing 2 titles and many expansions until 2019. Coincidentally,
-        Activision was then the company Microsoft announced its intention to
-        acquire in 2022.
+        history. They were part of PlayStation&#39;s main rival, Xbox, for most
+        of the 2000s and created their flagship IP, Halo. Then in the 2010s,
+        they worked with Activision on the Destiny IP, releasing 2 titles and
+        many expansions until 2019. Coincidentally, Activision was then the
+        company Microsoft announced its intention to acquire in 2022.
       </Paragraph>
       <Paragraph>
         2022 was also an important year for Bungie, as that was when Sony
         acquired them. Yet, Bungie&#39;s uniqueness continued, as they&#39;re
-        the only first-party studio not under PS Studios. Instead, they&#39;re
-        an independent Sony subsidiary. Bungie are also the only first-party
-        developer who can ship their games to all competing platforms such as
-        Xbox, even at launch.
+        technically the only first-party developer not under PS Studios.
+        Instead, they&#39;re an independent Sony subsidiary. Bungie are also the
+        only first-party studio who can ship their games to all competing
+        platforms such as Xbox, even at launch.
       </Paragraph>
       <Paragraph>
         Why does Bungie have more freedom than all other PS Studios?
@@ -92,9 +91,9 @@ function BungiePage(): JSX.Element {
             Instead, Sony are helping Bungie simply survive, which isn&#39;t
             even assured as they have no title in active development. This
             indictment alone makes Bungie the biggest failure of the PS5 era,
-            including the 9 PS Studios closed. The combined losses of those 9, even
-            factoring in the hundreds of millions lost on Firewalk, aren&#39;t
-            close to the billions Sony burned on Bungie.
+            including the 9 PS Studios closed. The combined losses of those 9,
+            even factoring in the hundreds of millions lost on Firewalk,
+            aren&#39;t close to the billions Sony burned on Bungie.
           </Paragraph>
         </div>
         <div className="md:flex md:flex-col md:items-center">

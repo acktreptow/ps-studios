@@ -33,7 +33,7 @@ function FirespritePage(): JSX.Element {
         ex-Studio Liverpool (previously Psygnosis) employees after Sony closed
         the studio weeks earlier to reduce EU headcount. Firesprite&#39;s first
         major game was 2018&#39;s The Persistence, which launched on PS4 as well
-        as Xbox One and Nintendo Switch since Sony wouldn&#39;t acquire
+        as Xbox One and Nintendo Switch, since Sony wouldn&#39;t acquire
         Firesprite until 2021.
       </Paragraph>
       <Paragraph>
@@ -44,10 +44,12 @@ function FirespritePage(): JSX.Element {
         score (75) out of the PS Studios who&#39;ve shipped a PS5 title.
       </Paragraph>
       <Paragraph marginBottom={8}>
-        Crunch was also necessary to ship Horizon VR despite its reception. All
-        but one founder and many other staff also left once retention bonuses
-        were paid out, and layoffs then took place a year later, after reports
+        Crunch was also necessary to ship Horizon VR despite its reception, all
+        but 1 founder and many other staff left once retention bonuses were paid
+        out, and layoffs then took place a year later, in 2024, after reports
         that their unannounced live-service Twisted Metal game was cancelled.
+        Essentially, Firesprite&#39;s short history as a PS Studio couldn&#39;t
+        have begun much worse.
       </Paragraph>
       <ImageSection flexOnMdScreens={false}>
         <div>

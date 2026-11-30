@@ -67,14 +67,23 @@ function FirespritePage(): JSX.Element {
             drama, Dispatch) are co-writing it. However, Firesprite still face
             an uphill battle.
           </Paragraph>
-          <Paragraph marginBottom={8}>
+          <Paragraph>
             UD2 is being made by a studio that&#39;s suffered layoffs, loss of
             leadership, game cancellations, and haven&#39;t shipped a game above
             80 on Metacritic. UD&#39;s remake on PS5/PC by Ballistic Moon also
-            damaged confidence in Sony&#39;s stewardship of the IP. Most felt
+            damaged confidence in Sony&#39;s stewardship of the IP, as most felt
             the 2024 remake was inferior to the 2015 original and its poor sales
-            led to BM closing. Considering these factors, it&#39;s unlikely UD2
-            succeeds critically or commercially.
+            led to BM closing.
+          </Paragraph>
+          <Paragraph marginBottom={8}>
+            Considering these factors, as well as others like the inopportune
+            January release for a horror game and weak economy, there&#39;s a
+            very good chance that UD2 fails critically and/or commercially. If
+            either were to happen, not only would this solidify Firesprite&#39;s
+            track record on PS5 as a failure, but it may well be the final nail
+            in the coffin for a studio that haven&#39;t shown any reason why their
+            fortunes will change on the upcoming PS6, making closure a logical
+            outcome.
           </Paragraph>
         </div>
         <div className="md:flex md:flex-col md:items-center">

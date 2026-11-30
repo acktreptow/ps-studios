@@ -65,16 +65,26 @@ function BungiePage(): JSX.Element {
             excellently ended the main narrative. However, starting with
             2023&#39;s Lightfall, all yearly expansions sold well below
             expectations. By 2026, Sony had enough and announced D2&#39;s final
-            major content update, then laid off most of the team.
+            major content update (at least initially), then laid off most of the
+            team.
           </Paragraph>
           <Paragraph>
-            Bungie also launched a second live-service called Marathon in 2026.
-            This PvP extraction FPS also received critical acclaim despite
-            pre-launch issues such as a stolen art scandal. However, it too has
-            severely underperformed, to the point where it has roughly 10% of
-            D2&#39;s Steam player base, months after its final update. While
-            Bungie are experimenting with more player-friendly PvE modes, this
-            hasn&#39;t turned around Marathon&#39;s fortunes.
+            Bungie also launched Marathon, a second live-service, in 2026. This
+            PvP extraction FPS received critical acclaim despite pre-launch
+            issues such as a stolen art scandal. However, it too has severely
+            underperformed, which has forced Bungie to experiment with more
+            player-friendly PvE modes to lower the barrier of entry.
+            Unfortunately, while this pivot is still ongoing, it has yet to turn
+            around Marathon&#39;s fortunes, which still only has roughly 20% of
+            D2&#39;s Steam player base.
+          </Paragraph>
+          <Paragraph>
+            These low numbers actually led to a mea culpa on D2, which is now
+            getting 1 more major update that unvaults most early D2 content
+            currently locked to all players, as a gesture of much-needed
+            goodwill. However, full production doesn&#39;t begin until February
+            2027 for a targeted early 2028 release, which really conveys just
+            how unplanned this update was.
           </Paragraph>
           <Paragraph>
             With 2 live services not making enough money to justify Bungie&#39;s
@@ -89,7 +99,7 @@ function BungiePage(): JSX.Element {
           <Paragraph marginBottom={8}>
             Bungie were meant to help Sony flourish in the live-service market.
             Instead, Sony are helping Bungie simply survive, which isn&#39;t
-            even assured as they have no title in active development. This
+            even assured as they have no new title in active development. This
             indictment alone makes Bungie the biggest failure of the PS5 era,
             including the 9 PS Studios closed. The combined losses of those 9,
             even factoring in the hundreds of millions lost on Firewalk,

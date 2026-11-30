@@ -73,21 +73,37 @@ function GuerrillaGamesPage(): JSX.Element {
             phone title.
           </Paragraph>
           <Paragraph>
-            Fortunately, sentiment around HHG&#39;s gameplay and presentation
-            was mostly positive across its 2 closed playtests, which needed to
-            happen. Otherwise, the hardcore base wouldn&#39;t just fail to
-            evangelize HHG, they&#39;d crucify its reputation like they did
-            Concord. HHG would then have little chance to connect with the more
-            casual live-service PS5 audience who might try an okay game, but not
-            an uncool one. However, this is only a positive start that needs to
-            continue.
+            Unfortunately, this negative sentiment around HHG was then validated
+            across its 2 closed playtests in early 2026. According to reputable
+            sources, this feedback caused Sony to reset development in June by
+            stripping out any live-service components and pivoting to a
+            traditional cooperative multiplayer game with a story mode, at a
+            much smaller scope.
+          </Paragraph>
+          <Paragraph>
+            Yet, HHG is still on thin ice. Guerrilla apparently have until
+            December 2026 to prove that HHG is still worth shipping, or it&#39;s
+            cancelled. I predict this happens. Gamers might try a mediocre
+            title, but not an uncool one, which is where HHG firmly stands due
+            to its art style. Unless Guerrilla revert to the high-fidelity
+            graphics the IP is known for, HHG has little chance of finding a
+            large enough audience, especially when other spinoffs have proven
+            only the mainline titles sell.
+          </Paragraph>
+          <Paragraph>
+            Rumors also suggest a very small team at Guerrilla are working on
+            Horizon 3, which is years away. Even if it&#39;s PS6-only, Guerrilla
+            should announce it as soon as possible. At the very least,
+            confirming a high-fidelity single-player Horizon will retain some of
+            the goodwill Guerrilla have mostly lost after wasting years of the PS5
+            generation on yet another PS Studios live-service failure.
           </Paragraph>
           <Paragraph marginBottom={8}>
-            Rumors suggest Guerrilla are also working on Horizon 3. Even if
-            it&#39;s a cross-gen PS6 title that&#39;s years away, Guerrilla
-            should announce it. At the very least, confirming a high-fidelity
-            singleplayer Horizon will take some heat off yet another
-            live-service from a premier PS Studio.
+            HFW finished on a cliffhanger that perfectly set up the final
+            chapter of a trilogy. That a live-service was chosen over this layup
+            really showcases how much mismanagement occurred at Guerrilla
+            post-HFW. They&#39;ll now leave a much weaker legacy on PS5 that was
+            easily avoidable.
           </Paragraph>
         </div>
         <div className="md:flex md:flex-col md:items-center">

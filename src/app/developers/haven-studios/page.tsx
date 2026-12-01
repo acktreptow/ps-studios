@@ -105,12 +105,12 @@ function HavenStudiosPage(): JSX.Element {
             Bungie&#39;s Marathon would be a great place for Haven to support
             via their online expertise. Not only does it need lots of resources
             as it ships more PvE-focused modes, but Bungie&#39;s recommitment to
-            Destiny 2 also means not all of the studio can focus on it.
-            Furthermore, if Marathon&#39;s critical acclaim is eventually
-            matched by a larger audience, even as support, Haven will achieve
-            more success than they ever would&#39;ve with Fairgames. Hopefully,
-            something like this happens so Haven can leave a somewhat positive
-            legacy on PS5.
+            Destiny 2 (which Haven could also support) means not all of Bungie
+            can focus on it. Furthermore, if Marathon&#39;s critical acclaim is
+            eventually matched by a larger audience, even as support, Haven will
+            achieve more success than they ever would&#39;ve with Fairgames.
+            Hopefully, a scenario like this happens so Haven can leave a
+            somewhat positive legacy on PS5.
           </Paragraph>
         </div>
         <div className="md:flex md:flex-col md:items-center">

@@ -65,28 +65,52 @@ function HavenStudiosPage(): JSX.Element {
         <div>
           <SubTitle subtitle="My Analysis & Predictions" />
           <Paragraph>
-            In February 2025, an exposé reported that Fairgames (it&#39;s now
-            dropped the $) was internally delayed from Fall 2025 to Spring 2026.
-            Then in May 2025, Sony announced that Raymond left Haven without
-            saying why, and even Haven staff weren&#39;t told. However, Raymond
-            exited only a few weeks after an NDA&#39;d external playtest was
-            poorly received.
+            While Haven had stopped mentioning Fairgames (it dropped the $ at
+            some point before 2025 and was potentially rebranded again to Break
+            In), the studio still had many NDA&#39;d external playtests to gauge
+            how it was coming along. After all, despite the negative reception,
+            it was hard for the public to really take anything of substance away
+            from the CG announcement trailer.
           </Paragraph>
           <Paragraph>
-            The most recent update arrived in September 2025, when the creative
-            director also left. Again, likely another high-profile departure
-            following Fairgames&#39;s poor playtest feedback, which reportedly
-            concerned staff about its progress. It&#39;s now also well past
-            spring 2026 and Fairgames hasn&#39;t even been mentioned again, let
-            alone released.
+            Unfortunately, according to various exposés, Fairgames playtests
+            only furthered negative sentiments, which now included gameplay
+            issues. This led to at least 1 internal delay, Raymond abruptly
+            leaving Haven in May 2025 (even staff weren&#39;t told why), and the
+            creative director leaving in September 2025, while staff grew
+            increasingly concerned about the lack of progress.
+          </Paragraph>
+          <Paragraph>
+            Between the delay, Raymond/CD leaving, poor playtests, Sony&#39;s
+            colder feet in live services post-Concord, it being Haven&#39;s
+            debut title, and already negative consumer opinion, Fairgames had no
+            chance to succeed. So, in November 2026, Sony finally did the
+            inevitable and cancelled it.
+          </Paragraph>
+          <Paragraph>
+            Now going into 2027, Haven are a far cry from the studio Sony
+            envisioned when they were acquired. Yet surprisingly, Haven&#39;s
+            future has never seemed brighter, as they&#39;re now transitioning
+            into a support studio for other PS Studios, with no layoffs taking
+            place.
+          </Paragraph>
+          <Paragraph>
+            This is the best-case scenario. Haven&#39;s short, yet tumultuous
+            history as a PS Studio has made it impossible for any new project to
+            get a fair shake from the PS5 base in the short-term. This makes
+            Haven much more suited to a support capacity right now, where
+            they&#39;re out of the public eye.
           </Paragraph>
           <Paragraph marginBottom={8}>
-            Between the delay, Raymond/the CD leaving, poor playtests,
-            Sony&#39;s colder feet in live services post-Concord, Fairgames
-            being Haven&#39;s debut title, and already negative consumer
-            opinion, it&#39;s hard not to be extremely pessimistic. At this
-            point, it&#39;s far more likely Haven close than Fairgames achieving
-            critical or commercial success.
+            Bungie&#39;s Marathon would be a great place for Haven to support
+            via their online expertise. Not only does it need lots of resources
+            as it ships more PvE-focused modes, but Bungie&#39;s recommitment to
+            Destiny 2 also means not all of the studio can focus on it.
+            Furthermore, if Marathon&#39;s critical acclaim is eventually
+            matched by a larger audience, even as support, Haven will achieve
+            more success than they ever would&#39;ve with Fairgames. Hopefully,
+            something like this happens so Haven can leave a somewhat positive
+            legacy on PS5.
           </Paragraph>
         </div>
         <div className="md:flex md:flex-col md:items-center">

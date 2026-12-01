@@ -37,11 +37,13 @@ function HavenStudiosPage(): JSX.Element {
             from Sony, who then acquired the studio outright in 2022.
           </Paragraph>
           <Paragraph marginBottom={8}>
-            Haven&#39;s first title is FairGame$, a live-service competitive
-            heist shooter for PS5/PC. Unfortunately, while Haven have remained
-            silent ever since its CG announcement trailer in May 2023,
-            information from trusted leakers paints an incredibly negative
-            picture.
+            Haven then announced their debut title, Fairgame$, a live-service
+            competitive heist shooter for PS5/PC, shortly after in May 2023.
+            Unfortunately, this CG announcement trailer was negatively received,
+            which likely played a part in Haven remaining silent for around 3.5
+            years. However, information from trusted leakers still came out to
+            paint an incredibly negative picture of both the game and studio
+            that resulted in some inevitable outcomes.
           </Paragraph>
         </div>
         <div className="md:flex md:flex-col md:items-center">

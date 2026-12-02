@@ -62,16 +62,23 @@ function HousemarquePage(): JSX.Element {
             While Returnal is a roguelike, Saros is a roguelite, and this pivot
             to more permanent progression between runs was the marketing focal
             point. In theory, a more approachable Returnal (which many found too
-            hard) should&#39;ve furthered its mainstream appeal. However,
-            Saros&#39;s sales trajectory is slightly slower than Returnal&#39;s,
-            despite launching on a much larger PS5 install base.
+            hard) should&#39;ve furthered its mainstream appeal. After all,
+            that&#39;s why Saros&#39;s &#39;Come Back Stronger&#39; mantra was
+            plastered all over its marketing.
           </Paragraph>
           <Paragraph>
-            Critically, Saros performed as well as Returnal on Metacritic.
-            However, consensus among gamers was that the amount of permanent
-            progression and gameplay modifiers was an overcorrection, resulting
-            in Saros losing some of Returnal&#39;s magic that stuck long after
-            players put it down.
+            However, Saros&#39;s sales trajectory is surprisingly slower than
+            Returnal&#39;s, despite launching on a much larger PS5 install base.
+            For example, while Returnal sold 500k copies in less than 3 months,
+            it took Saros 5-6 months to achieve this milestone.
+          </Paragraph>
+          <Paragraph>
+            Critically, Saros performed as well as Returnal on Metacritic. Yet,
+            in another surprising outcome, consensus among general gamers was
+            that the amount of permanent progression and gameplay modifiers was
+            a little too much of an overcorrection, resulting in Saros losing
+            some of Returnal&#39;s magic that stuck long after players put it
+            down.
           </Paragraph>
           <Paragraph>
             Despite slightly unfavorable comparisons, though, Saros&#39;s
@@ -80,15 +87,16 @@ function HousemarquePage(): JSX.Element {
             too. Most importantly, they&#39;ve successfully reinvented
             themselves with these 2 titles during Sony&#39;s live-service push,
             making Housemarque easily one of the bright spots for PS Studios
-            this generation.
+            this PS5 generation.
           </Paragraph>
           <Paragraph marginBottom={8}>
             Housemarque are likely done on PS5 aside from Saros&#39;s
             post-launch content like new modes and features, which Sony hope
-            will attract new players. But even is this doesn&#39;t happen,
-            they&#39;re still in an excellent position to reach greater heights
-            on PS6. Especially if they find that perfect middle ground between
-            Returnal and Saros.
+            attracts new players. Yet, even if this doesn&#39;t happen in
+            numbers that bring sales more in line with Returnal&#39;s,
+            Housemarque are still in an excellent position to reach greater
+            heights on PS6. Especially if they find that perfect middle ground
+            between Returnal and Saros for difficulty and progression.
           </Paragraph>
         </div>
         <div>

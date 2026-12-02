@@ -29,12 +29,13 @@ function HousemarquePage(): JSX.Element {
       />
       <SubTitle subtitle="History" />
       <Paragraph>
-        Founded in 1995, Housemarque are a Finnish developer that, prior to PS5,
-        were primarily known for critically acclaimed arcade shooters like Super
-        Stardust and Resogun. Most of Housemarque&#39;s games in their 30+ year
-        history were also exclusively on PlayStation, with their last
-        multiplatform title being 2011&#39;s Outland, shipping on both PS3 and
-        Xbox 360.
+        In 1995, Bloodhouse and Terramarque, Finland&#39;s first commercial
+        developers, merged together to form Housemarque, making them the oldest
+        active developer in Finland. Prior to PS5, Housemarque were primarily
+        known for critically acclaimed arcade shooters like Super Stardust and
+        Resogun. Most of their games in the 30+ year history were also
+        exclusively on PlayStation, with their last multiplatform title being
+        2011&#39;s Outland, shipping on both PS3 and Xbox 360.
       </Paragraph>
       <Paragraph>
         In 2017, Housemarque decreed &#39;arcade is dead&#39; after the poor

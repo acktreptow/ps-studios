@@ -39,21 +39,25 @@ function InsomniacGamesPage(): JSX.Element {
         Unfortunately, by the early 2010s, Insomniac were over a decade removed
         from their last Spyro title, Resistance had been overshadowed by Call of
         Duty (as most FPS IPs were), and R&C titles were experiencing declining
-        sales due to IP fatigue from the volume of entries. This downward
-        trajectory caused Insomniac to adopt a spreadshot approach, developing
-        games for a variety of publishers and platforms. The most notable titles
-        from this branching out were 2013&#39;s Fuse for EA, 2014&#39;s Sunset
-        Overdrive for Xbox, and 2016&#39;s Edge of Nowhere for Oculus VR.
+        sales (from 3-4 million on PS2, to under 1 million at the end of PS3)
+        due to IP fatigue from the volume of entries. This downward trajectory
+        caused Insomniac to adopt a spreadshot approach, developing games for a
+        variety of publishers and platforms. The most notable titles from this
+        branching out were 2013&#39;s Fuse for EA, 2014&#39;s Sunset Overdrive
+        for Xbox, and 2016&#39;s Edge of Nowhere for Oculus VR. These titles
+        were even worse commercial failures.
       </Paragraph>
       <Paragraph marginBottom={8}>
-        While these games were also commercial failures, Insomniac still
-        continued working with Sony, and coincidentally, it was back home where
-        they found solid ground again. Insomniac released Marvel&#39;s
-        Spider-Man on PS4 in 2018 as a second-party title, which became not only
-        their highest-selling game ever, but also the highest-selling
-        Sony-published PS4 title. With this unprecedented success, it&#39;s no
-        surprise that Sony acquired Insomniac just a year later to start work on
-        their many PS5 games.
+        Fortunately, Insomniac still continued working with Sony, and
+        coincidentally, it was back home where they found solid ground again,
+        specifically on PS4. In 2016, Insomniac shipped a remake of the first
+        R&C to a similarly great critical reception, but more importantly, it
+        became the highest-selling entry at 7 million copies sold. Insomniac
+        then released Marvel&#39;s Spider-Man on PS4 in 2018, which became not
+        only their highest-selling game ever at 23 million units, but also the
+        highest-selling Sony-published PS4 title. With this unprecedented
+        success, it&#39;s no surprise that Sony finally acquired Insomniac just
+        a year later to start work on their many PS5 games.
       </Paragraph>
       <ImageSection flexOnMdScreens={false}>
         <div>
@@ -73,9 +77,8 @@ function InsomniacGamesPage(): JSX.Element {
             resulted in playable development builds online and the early reveal
             that Wolverine is the start of a PlayStation-exclusive X-Men
             trilogy. Fortunately, despite these issues, Wolverine was first
-            shown off again in 2025 with a gameplay deep dive, followed by
-            more trailers and other marketing that have been
-            positively received.
+            shown off again in 2025 with a gameplay deep dive, followed by more
+            trailers and other marketing that have been positively received.
           </Paragraph>
           <Paragraph marginBottom={8}>
             Even if Wolverine underperforms critically and/or commercially,

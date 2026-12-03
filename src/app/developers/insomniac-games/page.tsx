@@ -64,30 +64,41 @@ function InsomniacGamesPage(): JSX.Element {
           <SubTitle subtitle="My Analysis & Predictions" />
           <Paragraph>
             Considering Insomniac&#39;s output in previous generations, it&#39;s
-            no surprise that they&#39;ve already shipped 4 PS5 games to critical
-            and commercial success, 3 of which were new experiences.
-            Furthermore, even though Insomniac have already released more PS5
-            titles than most developers will in the entire generation, their
-            next game, Marvel&#39;s Wolverine, is also nearing release.
+            no surprise that they shipped 5 PS5 titles, which is by far the most
+            by any PS Studio. Furthermore, the first 4 titles were critical and
+            commercial hits, 3 of which were also new experiences. However,
+            Insomniac&#39;s latest title, Marvel&#39;s Wolverine, couldn&#39;t
+            maintain this success.
           </Paragraph>
           <Paragraph>
-            Unfortunately, even though the 2021 CG announcement trailer stated a
-            2024 release, Wolverine has had a troubled development. Not only did
-            it lose its original directors, but the infamous Insomniac leak also
-            resulted in playable development builds online and the early reveal
-            that Wolverine is the start of a PlayStation-exclusive X-Men
-            trilogy. Fortunately, despite these issues, Wolverine was first
-            shown off again in 2025 with a gameplay deep dive, followed by more
-            trailers and other marketing that have been positively received.
+            Unfortunately, Wolverine had a troubled development that included a
+            2-year delay, the loss of its original directors, as well as the
+            infamous Insomniac leak that made development builds playable. These
+            issues help explain why Wolverine only received a 75 on Metacritic,
+            compared to the 85-90 scored by other Insomniac PS5 titles. This in
+            turn helped significantly slow its sales trajectory - it took
+            Wolverine 50 days to sell 2.4 million copies, which is less than the
+            2.5 million sold by Spider-Man 2 in 1 day, for example.
+          </Paragraph>
+          <Paragraph>
+            Yet, even with Wolverine&#39;s mediocre critical and commercial
+            performance, with 4 other great games previously released on PS5,
+            Insomniac have still more than pulled their weight in a generation
+            where PS Studios are primarily known for too few releases due to
+            PlayStation&#39;s failed live-service execution. After all, there
+            are many similarly-sized PS Studios out there like Naughty Dog and
+            Bend Studio who still haven&#39;t debuted 1 new PS5 title.
           </Paragraph>
           <Paragraph marginBottom={8}>
-            Even if Wolverine underperforms critically and/or commercially,
-            though, with 4 great games already released on PS5, Insomniac have
-            more than pulled their weight in a generation where PS Studios are
-            primarily known for too few releases due to PlayStation&#39;s failed
-            live-service execution. By simply being there for gamers with
-            consistent releases, they&#39;ve been the most important and
-            arguably best PS Studios developer of the PS5 era.
+            By simply being there for gamers with consistent releases,
+            they&#39;ve been the most important and arguably best PS Studios
+            developer of the PS5 era. Furthermore, there&#39;s a good chance
+            that Insomniac still aren&#39;t done. Despite Spider-Man: Miles
+            Morales also coming to PS4, its ability to ship PS5 consoles as a
+            launch title was still strong, which isn&#39;t surprising as
+            Insomniac&#39;s greatest successes in their 30+ year history were
+            with the Spider-Man IP. Following this blueprint with the rumored
+            Venom spinoff for PS5/6 therefore makes sense.
           </Paragraph>
         </div>
         <div className="md:flex md:flex-col md:items-center">

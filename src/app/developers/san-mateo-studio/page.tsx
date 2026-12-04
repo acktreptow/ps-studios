@@ -31,7 +31,7 @@ function SanMateoStudioPage(): JSX.Element {
         PS5 game, and you shouldn&#39;t expect them to.
       </Paragraph>
       <Paragraph marginBottom={8}>
-        San Mateo Studio did spin off a small team in 2014 called Pixelopus, who
+        San Mateo Studio did spin off a small team in 2014 called PixelOpus, who
         released 2 games before the PS5 launched. However, despite many award
         nominations for their second game (2019&#39;s Concrete Genie on PS4),
         low sales, mediocre reviews, and their more AA singleplayer DNA resulted
@@ -46,14 +46,14 @@ function SanMateoStudioPage(): JSX.Element {
             shipped a PS5 game where they were the primary developer. In fact,
             the last game they traditionally developed was 2004&#39;s Jet Li:
             Rise to Honor on PS2, an action-adventure that only scored 68 on
-            Metacritic primarily due to its short length, somewhat shallow combat, and difficulty spikes.
-            Though, it was praised for Jet Li&#39;s motion capture and voice
-            acting.
+            Metacritic primarily due to its short length, somewhat shallow
+            combat, and difficulty spikes. Though, it was praised for Jet
+            Li&#39;s motion capture and voice acting.
           </Paragraph>
           <Paragraph marginBottom={8}>
             If you&#39;re looking for your next first-party PS5 game, you should
             look elsewhere. If anything, San Mateo Studio is more likely to
-            close if Pixelopus, their expensive California location, and Jet
+            close if PixelOpus, their expensive California location, and Jet
             Li&#39;s reception are any indications. Though, closure is still
             highly unlikely.
           </Paragraph>

@@ -65,7 +65,8 @@ function InsomniacGamesPage(): JSX.Element {
           <Paragraph>
             Considering Insomniac&#39;s output in previous generations, it&#39;s
             no surprise that they shipped 5 PS5 titles, which is by far the most
-            by any PS Studio. Furthermore, the first 4 titles were critical and
+            by any PS Studio (except for San Diego Studio&#39;s yearly MLB: The
+            Show IP). Furthermore, the first 4 titles were critical and
             commercial hits, 3 of which were also new experiences. However,
             Insomniac&#39;s latest title, Marvel&#39;s Wolverine, couldn&#39;t
             maintain this success.
@@ -87,7 +88,7 @@ function InsomniacGamesPage(): JSX.Element {
             where PS Studios are primarily known for too few releases due to
             PlayStation&#39;s failed live-service execution. After all, there
             are many similarly-sized PS Studios out there like Naughty Dog and
-            Bend Studio who still haven&#39;t debuted 1 new PS5 title.
+            Guerrilla Games who still haven&#39;t debuted 1 new PS5 title.
           </Paragraph>
           <Paragraph marginBottom={8}>
             By simply being there for gamers with consistent releases,

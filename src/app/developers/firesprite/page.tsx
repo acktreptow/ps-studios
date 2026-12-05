@@ -39,9 +39,10 @@ function FirespritePage(): JSX.Element {
       <Paragraph>
         So far, Firesprite have released 2 PS5 games - an enhanced port of The
         Persistence in 2021, and flagship PSVR2 launch title Horizon Call of the
-        Mountain in 2023. Neither was particularly well received, critically or
+        Mountain in 2023. Neither was particularly well-received, critically or
         commercially. In fact, Firesprite have the lowest average Metacritic
-        score (75) out of the PS Studios who&#39;ve shipped a PS5 title.
+        score (75) out of the still-open PS Studios who&#39;ve shipped a PS5
+        title (Firewalk Studios only shipped Concord, which scored 62).
       </Paragraph>
       <Paragraph marginBottom={8}>
         Crunch was also necessary to ship Horizon VR despite its reception, all

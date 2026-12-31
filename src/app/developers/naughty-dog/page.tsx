@@ -42,23 +42,23 @@ function NaughtyDogPage(): JSX.Element {
         PS1/PS2 IPs, it was on PS3, with Uncharted 1-3 and The Last of Us, where
         their prestige grew to the point that many consider them the best PS
         Studio. These titles outperformed the already great Crash/Jak critical
-        reception, and in sales despite PS3&#39;s far lower install base.
+        reception and even in sales despite PS3&#39;s far lower install base.
       </Paragraph>
       <Paragraph marginBottom={8}>
         This newfound pedigree and success then continued into the PS4 era with
         critically and commercially acclaimed sequels/remasters across their PS3
         franchises. Uncharted 4 outsold every Jak game on PS2 combined, for
         example. Unfortunately, PS4&#39;s final year (2020) is also where
-        ND&#39;s ascent ends, as their output on PS5 so far has been incredibly
+        ND&#39;s ascent ends, as their output on PS5 has so far been incredibly
         disappointing.
       </Paragraph>
       <ImageSection flexOnMdScreens={false}>
         <div>
           <SubTitle subtitle="My Analysis & Predictions" />
           <Paragraph>
-            So far, ND have only shipped remasters or remakes of Uncharted or
+            Currently, ND have only shipped remasters or remakes of Uncharted or
             TLOU games on PS5. While they received noticeable graphics and
-            framerate improvements, they&#39;re somewhat unnecessary as the PS4
+            framerate improvements, they&#39;re still somewhat unnecessary as the PS4
             versions still play great on PS5.
           </Paragraph>
           <Paragraph>

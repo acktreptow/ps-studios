@@ -34,12 +34,12 @@ function GuerrillaGamesPage(): JSX.Element {
         after their debut title Shellshock: Nam &#39;67 for PS2, Xbox, and PC.
         Shellshock was also Guerrilla&#39;s only multiplatform game, as Sony
         acquired the Amsterdam studio just 1 year later, making them one of the
-        oldest PlayStation developers.
+        oldest PS Studios.
       </Paragraph>
       <Paragraph>
         Guerrilla then made 4 more Killzone titles across PSP, PS3, and PS4,
         before pivoting to the action RPG Horizon IP they&#39;re now most known
-        for, with 2017&#39;s Horizon Zero Dawn for PS4. This pivot was
+        for with 2017&#39;s Horizon Zero Dawn for PS4. This pivot was
         immediately successful - HZD&#39;s 24+ million copies sold is roughly 3x
         more than the entire Killzone IP combined. HZD&#39;s Metacritic is also
         higher than every Killzone except Killzone 2.
@@ -57,10 +57,10 @@ function GuerrillaGamesPage(): JSX.Element {
         critical reception and sold very poorly.
       </Paragraph>
       <Paragraph marginBottom={8}>
-        Outside of these collaborations, Guerrilla stayed silent until 2026,
-        when they announced Horizon Hunters Gathering. This (then live-service)
-        co-op title now faces an uphill battle to win over the hardcore PS5 base
-        that was expecting Horizon 3.
+        Outside of these collaborations, Guerrilla stayed silent until 2026 when
+        they announced Horizon Hunters Gathering. This (then live-service) co-op
+        title now faces an uphill battle to win over the hardcore PS5 base that
+        was expecting Horizon 3.
       </Paragraph>
       <ImageSection flexOnMdScreens={false}>
         <div>
@@ -95,8 +95,8 @@ function GuerrillaGamesPage(): JSX.Element {
             Horizon 3, which is years away. Even if it&#39;s PS6-only, Guerrilla
             should announce it as soon as possible. At the very least,
             confirming a high-fidelity single-player Horizon will retain some of
-            the goodwill Guerrilla have mostly lost after wasting years of the PS5
-            generation on yet another PS Studios live-service failure.
+            the goodwill Guerrilla have mostly lost after wasting years of the
+            PS5 generation on yet another PS Studios live-service failure.
           </Paragraph>
           <Paragraph marginBottom={8}>
             HFW finished on a cliffhanger that perfectly set up the final

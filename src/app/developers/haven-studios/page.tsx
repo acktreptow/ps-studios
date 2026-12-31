@@ -88,29 +88,28 @@ function HavenStudiosPage(): JSX.Element {
             inevitable and cancelled it.
           </Paragraph>
           <Paragraph>
-            Now going into 2027, Haven are a far cry from the studio Sony
-            envisioned when they were acquired. Yet surprisingly, Haven&#39;s
-            future has never seemed brighter, as they&#39;re now transitioning
-            into a support studio for other PS Studios, with no layoffs taking
-            place.
+            Now in 2027, Haven are a far cry from the studio Sony envisioned
+            when they were acquired. Yet surprisingly, Haven&#39;s future has
+            never seemed brighter, as they&#39;re now transitioning into a
+            support studio for other PS Studios with no layoffs taking place.
           </Paragraph>
           <Paragraph>
             This is the best-case scenario. Haven&#39;s short, yet tumultuous
-            history as a PS Studio has made it impossible for any new project to
-            get a fair shake from the PS5 base in the short-term. This makes
-            Haven much more suited to a support capacity right now, where
-            they&#39;re out of the public eye.
+            history as a PS Studio has made it impossible for a Haven project
+            to get a fair shake from the PS5 base in the short-term. This makes
+            Haven more suited to a support capacity right now, where they&#39;re
+            out of the public eye.
           </Paragraph>
           <Paragraph marginBottom={8}>
-            Bungie&#39;s Marathon would be a great place for Haven to support
-            via their online expertise. Not only does it need lots of resources
-            as it ships more PvE-focused modes, but Bungie&#39;s recommitment to
-            Destiny 2 (which Haven could also support) means not all of Bungie
-            can focus on it. Furthermore, if Marathon&#39;s critical acclaim is
-            eventually matched by a larger audience, even as support, Haven will
-            achieve more success than they ever would&#39;ve with Fairgames.
-            Hopefully, a scenario like this happens so Haven can leave a
-            somewhat positive legacy on PS5.
+            Currently, Bungie would be a great studio for Haven to support. Not
+            only does Marathon need lots of resources as it ships more
+            PvE-focused modes, but Bungie&#39;s recommitment to Destiny 2 could
+            use Haven&#39;s online expertise as they start unvaulting early
+            content to work with present day D2. Furthermore, if Marathon&#39;s
+            critical acclaim is eventually matched by a larger audience, even as
+            support, Haven will achieve more success than they ever would&#39;ve
+            with Fairgames. Hopefully, a scenario like this happens so Haven can
+            leave a somewhat positive legacy on PS5.
           </Paragraph>
         </div>
         <div className="md:flex md:flex-col md:items-center">

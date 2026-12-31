@@ -68,7 +68,7 @@ function BendStudioPage(): JSX.Element {
             </li>
             <li>
               Bend&#39;s new leadership then greenlit a live-service original IP
-              (project &#39;Mirror Pond&#39;).
+              (project Mirror Pond).
             </li>
             <li>
               That game was then cancelled in January 2025, likely due to
@@ -88,8 +88,10 @@ function BendStudioPage(): JSX.Element {
             power struggle. Between that, Sony&#39;s increased reluctance in
             live services, DG getting a remaster, and the much more positive
             general consensus around the IP over the years, there&#39;s a better
-            chance DG2 is also eventually greenlit, especially if this rumored
-            2027 title does well.
+            chance DG2 is also eventually greenlit. This is especially the case
+            if this rumored 2027 title does well, as not only would that ensure
+            Bend keep their lights on, but it would make it harder for Sony to
+            reject pitches now that Bend are back in a position of strength.
           </Paragraph>
           <Paragraph marginBottom={8}>
             DG2 would now be a PS6 title, though, meaning the PS5 generation has

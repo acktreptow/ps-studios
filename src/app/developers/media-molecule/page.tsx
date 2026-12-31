@@ -37,7 +37,7 @@ function MediaMoleculePage(): JSX.Element {
       <Paragraph>
         MM then moved on to 2013&#39;s platformer-adventure Tearaway, which was
         developed to take advantage of the majority of PS Vita&#39;s features
-        (camera, rear touch panel, etc.), before remaking and expanding the game
+        (camera, rear touch panel, etc), before remaking and expanding the game
         for PS4 in 2015. MM&#39;s next and most recent title was 2020&#39;s
         Dreams on PS4, meaning they haven&#39;t released a PS5 game.
         Furthermore, despite Dreams releasing nearly 7 years ago, MM still
@@ -48,7 +48,7 @@ function MediaMoleculePage(): JSX.Element {
         to be a new IP, is more of a game than a creative tool like Dreams, and
         is led by the director of Tren (the best-received made-in-Dreams game).
         Further rumors also suggest it&#39;s a social simulation inspired by
-        Animal Crossing and Harvest Moon. Most crucially, though, both its
+        Animal Crossing and Harvest Moon. Most crucially though, both its
         official announcement and release are finally rumored for 2027.
       </Paragraph>
       <ImageSection flexOnMdScreens={false}>
@@ -56,7 +56,7 @@ function MediaMoleculePage(): JSX.Element {
           <SubTitle subtitle="My Analysis & Predictions" />
           <Paragraph>
             Whatever MM&#39;s next game is, to call it important is an
-            understatement, as they&#39;re now far removed from their greatest
+            understatement as they&#39;re now far removed from their greatest
             successes seen on PS3. Dreams wasn&#39;t close to a commercial
             success, all 4 founders quit in recent years, and it was reported
             that MM nearly shuttered instead of London Studio in early 2024.

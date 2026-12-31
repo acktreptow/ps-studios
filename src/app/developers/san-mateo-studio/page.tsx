@@ -24,11 +24,12 @@ function SanMateoStudioPage(): JSX.Element {
       />
       <SubTitle subtitle="History" />
       <Paragraph>
-        Founded in 1998, San Mateo Studio (formerly Foster City Studio) works
-        out of California as a support studio for other PlayStation first-party
-        developers - particularly neighboring, California-based studios like
-        Naughty Dog and Insomniac. They therefore haven&#39;t shipped their own
-        PS5 game, and you shouldn&#39;t expect them to.
+        Founded internally in 1998, San Mateo Studio (formerly Foster City
+        Studio) works out of California as a support studio for other
+        PlayStation first-party developers - particularly neighboring,
+        California-based studios like Naughty Dog and Insomniac. They therefore
+        haven&#39;t shipped their own PS5 game, and you shouldn&#39;t expect
+        them to.
       </Paragraph>
       <Paragraph marginBottom={8}>
         San Mateo Studio did spin off a small team in 2014 called PixelOpus, who
@@ -47,14 +48,14 @@ function SanMateoStudioPage(): JSX.Element {
             the last game they traditionally developed was 2004&#39;s Jet Li:
             Rise to Honor on PS2, an action-adventure that only scored 68 on
             Metacritic primarily due to its short length, somewhat shallow
-            combat, and difficulty spikes. Though, it was praised for Jet
-            Li&#39;s motion capture and voice acting.
+            combat, and difficulty spikes, while it was praised for Jet Li&#39;s
+            motion capture and voice acting.
           </Paragraph>
           <Paragraph marginBottom={8}>
             If you&#39;re looking for your next first-party PS5 game, you should
             look elsewhere. If anything, San Mateo Studio is more likely to
             close if PixelOpus, their expensive California location, and Jet
-            Li&#39;s reception are any indications. Though, closure is still
+            Li&#39;s reception are any indications. Though closure is still
             highly unlikely.
           </Paragraph>
         </div>

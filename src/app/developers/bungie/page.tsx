@@ -75,13 +75,13 @@ function BungiePage(): JSX.Element {
             underperformed, which has forced Bungie to experiment with more
             player-friendly PvE modes to lower the barrier of entry.
             Unfortunately, while this pivot is still ongoing, it has yet to turn
-            around Marathon&#39;s fortunes, which still only has roughly 20% of
-            D2&#39;s Steam player base.
+            around Marathon&#39;s fortunes, which at its peak, still only has
+            roughly 50% of D2&#39;s Steam player base.
           </Paragraph>
           <Paragraph>
             These low numbers actually led to a mea culpa on D2, which is now
-            getting 1 more major update that unvaults most early D2 content
-            currently locked to all players, as a gesture of much-needed
+            getting (at least) 1 more major update that unvaults most early D2
+            content currently locked to all players, as a gesture of much-needed
             goodwill. However, full production doesn&#39;t begin until February
             2027 for a targeted early 2028 release, which really conveys just
             how unplanned this update was.

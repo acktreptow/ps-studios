@@ -29,9 +29,9 @@ function NixxesSoftwarePage(): JSX.Element {
         Founded in 1999, Nixxes Software are a Utrecht-based studio that have
         occupied a unique position within PS Studios since being acquired in
         2021. Whereas other first-party studios develop PS5 games either as the
-        lead studio (Naughty Dog, Insomniac, etc.), or as a support studio
-        (Valkyrie Entertainment, Malaysia Studio, etc.), Nixxes were acquired,
-        at least initially, to develop the PC ports of these PS5 titles.
+        lead studio (Naughty Dog, Insomniac, etc), or as a support studio
+        (Valkyrie Entertainment, Malaysia Studio, etc), Nixxes were acquired, at
+        least initially, to develop the PC ports of these PS5 titles.
       </Paragraph>
       <Paragraph>
         Since 2022, Nixxes have ported 9 PS5 titles to PC, with the most recent
@@ -59,7 +59,7 @@ function NixxesSoftwarePage(): JSX.Element {
             path. Not only does it make up for Bluepoint&#39;s closure, but
             Nixxes already proved they&#39;re good at it with 2024&#39;s Horizon
             Zero Dawn Remastered (which was closer to a remake, with re-recorded
-            dialogue, improved AI, new assets, etc.). Remaking IPs that really
+            dialogue, improved AI, new assets, etc). Remaking IPs that really
             need it, like inFamous and Killzone, is also an easy, relatively
             cheap, hearts-and-minds play that gives Sony some needed goodwill
             going into PS6.

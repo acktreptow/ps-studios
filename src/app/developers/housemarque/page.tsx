@@ -29,13 +29,13 @@ function HousemarquePage(): JSX.Element {
       />
       <SubTitle subtitle="History" />
       <Paragraph>
-        In 1995, Bloodhouse and Terramarque, Finland&#39;s first commercial
-        developers, merged together to form Housemarque, making them the oldest
+        In 1995, Bloodhouse and Terramarque (Finland&#39;s first commercial
+        developers) merged together to form Housemarque, making them the oldest
         active developer in Finland. Prior to PS5, Housemarque were primarily
         known for critically acclaimed arcade shooters like Super Stardust and
         Resogun. Most of their games in the 30+ year history were also
         exclusively on PlayStation, with their last multiplatform title being
-        2011&#39;s Outland, shipping on both PS3 and Xbox 360.
+        2011&#39;s Outland for PS3, Xbox 360, and PC.
       </Paragraph>
       <Paragraph>
         In 2017, Housemarque decreed &#39;arcade is dead&#39; after the poor
@@ -81,7 +81,7 @@ function HousemarquePage(): JSX.Element {
             down.
           </Paragraph>
           <Paragraph>
-            Despite slightly unfavorable comparisons, though, Saros&#39;s
+            Despite slightly unfavorable comparisons though, Saros&#39;s
             critical acclaim was still in line with the best of
             Housemarque&#39;s arcade era, and surpassed those titles in sales
             too. Most importantly, they&#39;ve successfully reinvented

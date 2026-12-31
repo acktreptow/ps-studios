@@ -48,9 +48,9 @@ function NaughtyDogPage(): JSX.Element {
         This newfound pedigree and success then continued into the PS4 era with
         critically and commercially acclaimed sequels/remasters across their PS3
         franchises. Uncharted 4 outsold every Jak game on PS2 combined, for
-        example. Unfortunately, PS4&#39;s final year (2020) is also where
-        ND&#39;s ascent ends, as their output on PS5 has so far been incredibly
-        disappointing.
+        example. Unfortunately, the launch of The Last of Us Part II in
+        PS4&#39;s final year (2020) is also where ND&#39;s ascent ends, as their
+        output on PS5 has so far been incredibly disappointing.
       </Paragraph>
       <ImageSection flexOnMdScreens={false}>
         <div>
@@ -58,8 +58,8 @@ function NaughtyDogPage(): JSX.Element {
           <Paragraph>
             Currently, ND have only shipped remasters or remakes of Uncharted or
             TLOU games on PS5. While they received noticeable graphics and
-            framerate improvements, they&#39;re still somewhat unnecessary as the PS4
-            versions still play great on PS5.
+            framerate improvements, they&#39;re still somewhat unnecessary as
+            the PS4 versions still play great on PS5.
           </Paragraph>
           <Paragraph>
             ND should&#39;ve also already released their first new PS5 title,

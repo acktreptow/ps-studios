@@ -51,9 +51,9 @@ function HousemarquePage(): JSX.Element {
       <Paragraph marginBottom={8}>
         Due to this improved commercial success, it&#39;s unsurprising that Sony
         acquired Housemarque shortly after while they continued to support
-        Returnal with a PC version and co-op mode. Housemarque then announced
-        Saros as a spiritual sequel to Returnal in 2025, before shipping it in
-        2026 to a surprising reception.
+        Returnal with a PC port, a co-op mode, and a PS5 Pro patch. Housemarque
+        then announced Saros as a spiritual sequel to Returnal in 2025, before
+        shipping it in 2026 to a surprising reception.
       </Paragraph>
       <ImageSection flexOnMdScreens={true}>
         <div>
@@ -83,7 +83,7 @@ function HousemarquePage(): JSX.Element {
           <Paragraph>
             Despite slightly unfavorable comparisons though, Saros&#39;s
             critical acclaim was still in line with the best of
-            Housemarque&#39;s arcade era, and surpassed those titles in sales
+            Housemarque&#39;s arcade era, and it surpassed those titles in sales
             too. Most importantly, they&#39;ve successfully reinvented
             themselves with these 2 titles during Sony&#39;s live-service push,
             making Housemarque easily one of the bright spots for PS Studios

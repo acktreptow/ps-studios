@@ -72,7 +72,8 @@ function SanDiegoStudioPage(): JSX.Element {
             to migrate to another platform ecosystem.
           </Paragraph>
           <Paragraph>
-            Regarding non-MLB titles, SDS haven&#39;t shipped one as lead developer since the aforementioned Kill Strain. Their last
+            Regarding non-MLB titles, SDS haven&#39;t shipped one as lead
+            developer since the aforementioned Kill Strain. Their last
             co-developed titles were also just a little later, in 2017, with
             PS4&#39;s Drawn to Death and PSVR&#39;s Starblood Arena. All 3
             titles were very small in scope, yet still failed critically and
@@ -81,19 +82,18 @@ function SanDiegoStudioPage(): JSX.Element {
             other external economic factors.
           </Paragraph>
           <Paragraph>
-            Consequently, SDS will likely just continue with MLB during the PS5
-            era, with the next big change likely being a move from Switch to
-            Switch 2 for MLB 27. SDS also recently launched a standalone F2P
-            mobile version worth keeping an eye on, but it won&#39;t impact
-            their PS5 plans.
+            Consequently, SDS will almost certainly just continue with MLB
+            during the PS5 era, with the next big change likely being a move
+            from Switch to Switch 2 for MLB 27. SDS also recently launched a
+            standalone F2P mobile version worth keeping an eye on, but it
+            won&#39;t impact their PS5 plans.
           </Paragraph>
           <Paragraph marginBottom={8}>
-            After all, MLB 26 is the lowest-rated PS5 entry for myriad
-            issues. This was to the point that SDS brought back Tech Tests,
-            for the first time since MLB 23, to get necessary community feedback
-            before MLB 27 ships. Getting the mainline series back
-            on track has to be the focus before SDS also start shipping
-            on PS6 with MLB 28.
+            MLB 26 is the lowest-rated PS5 entry for myriad issues. This was to
+            the point that SDS brought back Tech Tests, for the first time since
+            MLB 23, to get necessary community feedback before MLB 27 ships.
+            Getting the mainline series back on track has to be the focus before
+            SDS also likely start shipping on PS6 with MLB 28.
           </Paragraph>
         </div>
         <div>

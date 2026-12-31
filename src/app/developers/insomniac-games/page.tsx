@@ -38,48 +38,49 @@ function InsomniacGamesPage(): JSX.Element {
       <Paragraph>
         Unfortunately, by the early 2010s, Insomniac were over a decade removed
         from their last Spyro title, Resistance had been overshadowed by Call of
-        Duty (as most FPS IPs were), and R&C titles were experiencing declining
-        sales (from 3-4 million on PS2, to under 1 million at the end of PS3)
-        due to IP fatigue from the volume of entries. This downward trajectory
-        caused Insomniac to adopt a spreadshot approach, developing games for a
-        variety of publishers and platforms. The most notable titles from this
-        branching out were 2013&#39;s Fuse for EA, 2014&#39;s Sunset Overdrive
-        for Xbox, and 2016&#39;s Edge of Nowhere for Oculus VR. These titles
-        were even worse commercial failures.
+        Duty (as most FPS IPs were), and the nearly annual R&C titles were
+        experiencing declining sales (from 3-4 million on PS2, to under 1
+        million at the end of PS3) due to IP fatigue from the volume of entries.
+        This downward trajectory caused Insomniac to adopt a spreadshot
+        approach, developing games for a variety of publishers and platforms.
+        The most notable titles from this branching out were 2013&#39;s Fuse for
+        EA, 2014&#39;s Sunset Overdrive for Xbox, and 2016&#39;s Edge of Nowhere
+        for Oculus VR. These titles were even worse commercial failures.
       </Paragraph>
       <Paragraph marginBottom={8}>
         Fortunately, Insomniac still continued working with Sony, and
         coincidentally, it was back home where they found solid ground again,
-        specifically on PS4. In 2016, Insomniac shipped a remake of the first
-        R&C to a similarly great critical reception, but more importantly, it
-        became the highest-selling entry at 7 million copies sold. Insomniac
-        then released Marvel&#39;s Spider-Man on PS4 in 2018, which became not
-        only their highest-selling game ever at 23 million units, but also the
-        highest-selling Sony-published PS4 title. With this unprecedented
-        success, it&#39;s no surprise that Sony finally acquired Insomniac just
-        a year later to start work on their many PS5 games.
+        specifically on PS4. In 2016 (and 3 years since the last release),
+        Insomniac shipped a remake of the first R&C to a similarly great
+        critical reception, but more importantly, it became the highest-selling
+        entry at 7 million copies sold. Insomniac then released Marvel&#39;s
+        Spider-Man on PS4 in 2018, which not only became their highest-selling
+        game ever at 23 million units, but also the highest-selling
+        Sony-published PS4 title. With this unprecedented success, it&#39;s no
+        surprise that Sony finally acquired Insomniac just a year later to start
+        work on their many PS5 games.
       </Paragraph>
       <ImageSection flexOnMdScreens={false}>
         <div>
           <SubTitle subtitle="My Analysis & Predictions" />
           <Paragraph>
             Considering Insomniac&#39;s output in previous generations, it&#39;s
-            no surprise that they shipped 5 PS5 titles, which is by far the most
-            by any PS Studio (except for San Diego Studio&#39;s yearly MLB: The
-            Show IP). Furthermore, the first 4 titles were critical and
-            commercial hits, 3 of which were also new experiences. However,
-            Insomniac&#39;s latest title, Marvel&#39;s Wolverine, couldn&#39;t
-            maintain this success.
+            no surprise that they shipped 5 PS5 games, which is by far the most
+            of any PS Studio (excluding San Diego Studio&#39;s yearly MLB
+            titles). Furthermore, the first 4 were critical and commercial hits,
+            3 of which were also new experiences. However, Insomniac&#39;s
+            latest title, Marvel&#39;s Wolverine, couldn&#39;t maintain this
+            success.
           </Paragraph>
           <Paragraph>
             Unfortunately, Wolverine had a troubled development that included a
             2-year delay, the loss of its original directors, as well as the
             infamous Insomniac leak that made development builds playable. These
             issues help explain why Wolverine only received a 75 on Metacritic,
-            compared to the 85-90 scored by other Insomniac PS5 titles. This in
-            turn helped significantly slow its sales trajectory - it took
+            compared to the 85-90 scored by other Insomniac PS5 titles, which
+            helped significantly slow its sales trajectory. For example, it took
             Wolverine 50 days to sell 2.4 million copies, which is less than the
-            2.5 million sold by Spider-Man 2 in 1 day, for example.
+            2.5 million sold by Spider-Man 2 in 1 day.
           </Paragraph>
           <Paragraph>
             Yet, even with Wolverine&#39;s mediocre critical and commercial

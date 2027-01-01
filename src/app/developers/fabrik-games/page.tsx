@@ -22,8 +22,8 @@ function FabrikGamesPage(): JSX.Element {
       <SubTitle subtitle="History" />
       <Paragraph>
         Founded in 2014, Fabrik Games were a Manchester-based studio that
-        developed 2016&#39;s Filthy Lucre on PS4 and 2017&#39;s The Lost Bear on
-        PSVR. Both titles failed to perform critically or commercially, and
+        developed 2016&#39;s Filthy Lucre for PS4 and 2017&#39;s The Lost Bear
+        for PSVR. Both titles failed to perform critically or commercially, and
         Fabrik wouldn&#39;t return to these IPs before they were acquired by
         Firesprite in 2021 to bolster their headcount. As Firesprite were
         purchased by Sony a few weeks prior, Fabrik became a de-facto PS Studio.
@@ -33,7 +33,7 @@ function FabrikGamesPage(): JSX.Element {
         particularly surprising, as both Fabrik and Firesprite were founded by
         Graeme Ankers. Fabrik had also already supported Firesprite during the
         development of their 2018 PSVR game The Persistence, so the transition
-        to a support studio was relatively smooth. However, while it was
+        to a support studio was as smooth as it could be. However, while it was
         initially thought that the Fabrik name would continue, this wasn&#39;t
         the case.
       </Paragraph>
@@ -48,7 +48,7 @@ function FabrikGamesPage(): JSX.Element {
             have no employees, and are non-trading.
           </Paragraph>
           <Paragraph marginBottom={8}>
-            For all intents and purposes, then, Fabrik are an inactive shell
+            For all intents and purposes then, Fabrik are an inactive shell
             within Sony and their employees have either moved on (e.g. former
             Studio Head Errol Ismail) or are now directly part of Firesprite.
             Fabrik will therefore never release a PS5 game, but much of their

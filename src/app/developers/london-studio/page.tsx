@@ -39,22 +39,21 @@ function LondonStudioPage(): JSX.Element {
       </Paragraph>
       <Paragraph marginBottom={8}>
         While Blood and Truth did well, the then-upcoming PS5 made a sequel
-        unlikely. Considering Sony&#39;s live-service push too, it&#39;s no
-        surprise LS pivoted there - especially as it was still consistent with
-        their experimental culture, as live services were new to them.
-        Unfortunately, this project was not only cancelled, but also caused
-        LS&#39;s closure in 2024.
+        unlikely. Considering Sony&#39;s live-service push too, it&#39;s little
+        surprise that LS pivoted there - especially as it was still consistent with
+        their experimental culture because live services were new to them.
+        Unfortunately though, this live-service (project Camden) was not only
+        cancelled, but also caused LS&#39;s closure in 2024.
       </Paragraph>
       <ImageSection flexOnMdScreens={false}>
         <div>
           <SubTitle subtitle="My Analysis & Predictions" />
           <Paragraph>
-            Project Camden was an online co-op combat game set in a modern
-            fantasy London, used the Soho engine LS built for PS5, and had the
-            longest development time in LS history. Sony&#39;s 2020-23
-            live-service push also meant Camden was easily greenlit, but
-            there&#39;s a major risk in following trends given how long game
-            development now is.
+            Camden was online co-op combat game set in a modern fantasy London,
+            used the Soho engine LS built for PS5, and had the longest
+            development time in LS history. Sony&#39;s 2020-23 live-service push
+            also meant Camden was easily greenlit, but there&#39;s a major risk
+            in following trends given how long game development now is.
           </Paragraph>
           <Paragraph>
             By 2024, there was a worse economy, less playtime post-lockdown, and
@@ -64,7 +63,7 @@ function LondonStudioPage(): JSX.Element {
             others.
           </Paragraph>
           <Paragraph>
-            It&#39;s a particular shame as they had a path for great success. In
+            It&#39;s a particular shame as they once had a path for great success. In
             2005, LS revealed 2 traditional AAA PS3 titles - The Getaway and
             Eight Days - with excellently received trailers. However, Sony
             cancelled both to reallocate money to others. Had these blockbusters

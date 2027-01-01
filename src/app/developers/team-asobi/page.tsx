@@ -45,9 +45,9 @@ function TeamAsobiPage(): JSX.Element {
         Asobi&#39;s next game, Astro Bot, was a more traditional title, as it
         wasn&#39;t developed around showcasing new PlayStation hardware. It
         launched in September 2024, with a near 4-year development cycle
-        resulting in it being Asobi&#39;s biggest game to date. Most
-        importantly, though, it led to monumental critical and commercial
-        success that no one saw coming.
+        resulting in it being Asobi&#39;s biggest game to date. Most importantly
+        though, it led to monumental critical and commercial success that no one
+        saw coming.
       </Paragraph>
       <ImageSection flexOnMdScreens={false}>
         <div>
@@ -60,20 +60,21 @@ function TeamAsobiPage(): JSX.Element {
             Awards.
           </Paragraph>
           <Paragraph>
-            Commercially, Astro Bot has sold 4.7 million copies and continues to
-            be an evergreen seller of around 100,000 a month, over 2 years after
-            launch. It&#39;s also part of PS5 bundles, is the first title to
-            have multiple themed DualSenses, and has received many free DLCs.
+            Commercially, Astro Bot has sold around 4.9 million copies and
+            continues to be an evergreen seller over 2 years after launch.
+            It&#39;s also part of PS5 bundles, is the first title to have
+            multiple themed DualSenses, and has received many free DLCs.
           </Paragraph>
           <Paragraph marginBottom={8}>
             Considering its relatively small, $50-$100 million budget, Astro Bot
-            has made around $200 million in profit. So whatever Asobi want to do
+            has made over $200 million in profit. So whatever Asobi want to do
             next, Sony are unlikely to say no. Though, I predict Asobi will
             either stick to Astro Bot&#39;s blueprint and release a worthy
             sequel at the end of PS5&#39;s lifecycle, or go back to their roots
-            and ship a launch title that uses Astro to showcase new PS6 hardware
-            features. Either way, it&#39;s likely coming at the end of
-            2027/early 2028.
+            and ship a PS6 launch title that uses Astro to showcase new hardware
+            features. This would be especially interesting considering the
+            rumored PS6 handheld variant. Either way, a new Asobi game is likely
+            coming at the end of 2027/early 2028.
           </Paragraph>
         </div>
         <div className="md:flex md:flex-col md:items-center">

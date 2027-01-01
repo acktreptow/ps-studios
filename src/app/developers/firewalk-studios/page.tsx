@@ -69,16 +69,17 @@ function FirewalkStudiosPage(): JSX.Element {
             Concord marked the first time Sony refunded a game due to its
             reception. When factoring in Firewalk&#39;s acquisition cost as
             well, the Concord experiment easily resulted in over $100 million in
-            losses. These are historic failures for PS Studios, rivalled only by
-            Bungie in the PS5 era, and it forced Sony to reassess their overall
-            live-service execution.
+            losses. These are historic reputational and monetary failures for PS
+            Studios, rivalled only by Bungie in the PS5 era, and it forced Sony
+            to reassess their overall live-service execution.
           </Paragraph>
           <Paragraph>
-            Sony never want another Concord-level embarrassment, so since 2025,
-            they&#39;ve been cancelling any upcoming live-service title which
-            showed this potential. Now as of 2027, the vast majority have been
-            cancelled, many of which occurred before even being officially
-            announced, and the remaining few like 4:Loop are still on thin ice.
+            Sony never want another Concord-level embarrassment, so they got
+            even stricter in cancelling any upcoming live-service title that
+            showed even the slightest potential for this outcome. Now as of
+            2027, the vast majority have been cancelled, many of which occurred
+            before even being officially announced, and the remaining few like
+            4:Loop are still on thin ice.
           </Paragraph>
           <Paragraph marginBottom={8}>
             Unfortunately, this pivot came too late into the generation to make
@@ -86,7 +87,8 @@ function FirewalkStudiosPage(): JSX.Element {
             at the very least, PS6 won&#39;t deal with such an aggressive
             live-service push. This isn&#39;t the legacy Firewalk wanted, but
             for the hardcore PS5 base, their sacrifice was worth it to get all
-            of PS Studios back on track for the next generation.
+            of PS Studios, but especially prestigious ones like Naughty Dog and
+            (hopefully) Guerrilla, back on track for the next generation.
           </Paragraph>
         </div>
         <div className="md:flex md:flex-col md:items-center">

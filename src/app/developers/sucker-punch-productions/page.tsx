@@ -29,7 +29,7 @@ function SuckerPunchProductionsPage(): JSX.Element {
       />
       <SubTitle subtitle="History" />
       <Paragraph>
-        Sucker Punch are a Washington-based studio that was founded in 1997 to
+        Sucker Punch are a Washington-based studio that were founded in 1997 to
         develop N64 platformer Rocket: Robot on Wheels. Despite poor sales, Sony
         were impressed with its critical reception, so they funded SP&#39;s Sly
         Cooper trilogy for the PS2 and inFamous 1/2 on the PS3. These 2 IPs not
@@ -46,22 +46,28 @@ function SuckerPunchProductionsPage(): JSX.Element {
         Ghost of Tsushima. This third-person samurai action-adventure is the
         PS4&#39;s fastest-selling first-party debut at 2.4 million copies sold
         in 3 days. Tsushima then got a PS5 Director&#39;s Cut in 2021, which
-        included a well-received story expansion that helped push
-        Tsushima past 13 million copies, making it SP&#39;s best-selling game.
-        With this continued sales momentum, SP naturally stuck with the IP for
-        their most recent title - PS5&#39;s Ghost of Yōtei.
+        included a well-received story expansion that helped push Tsushima past
+        13 million copies, making it SP&#39;s best-selling game. With this
+        continued sales momentum, SP naturally stuck with the IP for their most
+        recent title - PS5&#39;s Ghost of Yōtei.
       </Paragraph>
       <ImageSection flexOnMdScreens={true}>
         <div>
           <SubTitle subtitle="My Analysis & Predictions" />
           <Paragraph>
             Yōtei - a standalone sequel taking place 329 years after Tsushima -
-            launched in October 2025, to similar critical and commercial success
-            that Tsushima achieved. It sold 3.3 million copies within the first
-            month and finished as 2025&#39;s 11th best-selling game in the US,
-            for example. This was followed by its Legends multiplayer and Echoes
-            of Sekigahara narrative expansions in March and October 2026
+            launched in October 2025, to similar critical acclaim as Tsushima.
+            This was followed by its Legends multiplayer and Echoes of
+            Sekigahara narrative expansions in March and October 2026
             respectively, both of which also reviewed well.
+          </Paragraph>
+          <Paragraph>
+            Furthermore, while Yōtei&#39;s roughly 5.5 million copies sold
+            within the first year trails Tsushima&#39;s 7 million, the latter
+            did have the benefit of pandemic lockdowns and a higher PS4 install
+            base. Both titles also made nearly identical first-year revenue due
+            to myriad reasons like the move from $60 PS4 games to $70 PS5 games,
+            fewer PSN discounts for Yōtei, etc.
           </Paragraph>
           <Paragraph>
             However, due to the length of game development and how far the PS5

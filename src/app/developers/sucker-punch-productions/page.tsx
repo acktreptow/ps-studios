@@ -63,8 +63,8 @@ function SuckerPunchProductionsPage(): JSX.Element {
           </Paragraph>
           <Paragraph>
             Furthermore, while Yōtei&#39;s roughly 5.5 million copies sold
-            within the first year trails Tsushima&#39;s 7 million, the latter
-            did have the benefit of pandemic lockdowns and a higher PS4 install
+            within the first year trails Tsushima&#39;s nearly 7 million, the
+            latter did have the benefit of lockdowns and a higher PS4 install
             base. Both titles also made nearly identical first-year revenue due
             to myriad reasons like the move from $60 PS4 games to $70 PS5 games,
             fewer PSN discounts for Yōtei, etc.

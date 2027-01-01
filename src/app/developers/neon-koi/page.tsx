@@ -30,12 +30,12 @@ function NeonKoiPage(): JSX.Element {
         many leadership resignations.
       </Paragraph>
       <Paragraph marginBottom={8}>
-        When it comes to Neon Koi&#39;s PS5 output, they didn&#39;t even
-        announce anything. That&#39;s because they were a founding member of
-        PlayStation Studios&#39;s Mobile Division and were acquired to
-        exclusively develop mobile games. According to their 2022 acquisition
-        press release, their debut title was supposedly a AAA live-service
-        action game that was still very early in development.
+        Even when Neon Koi was still open, a PS5 title from them was never on
+        the table because they were a founding member of PlayStation
+        Studios&#39;s Mobile Division and were acquired to exclusively develop
+        mobile games. According to their 2022 acquisition press release, their
+        debut title was supposedly a AAA live-service action game that was still
+        very early in development.
       </Paragraph>
       <ImageSection flexOnMdScreens={false}>
         <div>
@@ -50,8 +50,8 @@ function NeonKoiPage(): JSX.Element {
             founder and the head of PlayStation&#39;s Mobile Division abruptly
             quit under suspicious circumstances in mid-2023, or the failed
             rebranding to Neon Koi a few months later. There was even a final
-            negative headline in NK&#39;s closure press release, which alluded
-            to their action game not being good enough.
+            negative headline in NK&#39;s closure press release that alluded to
+            their action game not being good enough.
           </Paragraph>
           <Paragraph marginBottom={8}>
             At best, Neon Koi are an insignificant PS5 era footnote in

@@ -53,19 +53,20 @@ function JapanStudioPage(): JSX.Element {
           <Paragraph>
             To be fair to Sony, it made sense to focus on Asobi. Astro&#39;s
             Playroom showcased potential realized with 2024&#39;s award-winning
-            Astro Bot - eclipsing the success of any title from other JS teams in
-            10+ years. Sony also has XDev for partnerships. However, these
+            Astro Bot - eclipsing the success of any title from other JS teams
+            in 10+ years. Sony also has XDev for partnerships. However, these
             points don&#39;t negate Sony&#39;s short-sighted dismissiveness of
             AA titles, where JS would be a tremendous attribute for PS5 right
             now.
           </Paragraph>
           <Paragraph>
-            Outside of Helldivers 2, Sony&#39;s live-service strategy has
-            failed. Most second-party games are cancelled, newly acquired
-            studios have delayed games or closed, and old studios like Bend have
-            wasted the PS5 generation on it. This has caused Sony&#39;s
-            first-party output to become sporadic since 2022, resulting in the
-            prestige of PS Studios taking a significant hit.
+            Outside of Helldivers 2, Sony&#39;s live-service strategy failed -
+            most titles were cancelled, newly acquired studios delayed games,
+            closed, or have become support studios, and older, more prestigious
+            single-player studios like Naughty Dog and Bend wasted the PS5
+            generation on it. These failures caused Sony&#39;s first-party
+            output to become sporadic since 2022, resulting in the prestige of
+            PS Studios taking a significant hit.
           </Paragraph>
           <Paragraph>
             JS&#39;s AA games don&#39;t sell millions with a 90+ Metacritic, but

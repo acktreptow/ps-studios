@@ -97,13 +97,13 @@ function BluepointGamesPage(): JSX.Element {
           </Paragraph>
           <Paragraph>
             Given Bluepoint&#39;s track record up until DS, it was
-            understandable to blame Sony when news of their closure first broke.
-            However, as new information came to light, it&#39;s clear that
-            Bluepoint&#39;s failures were mostly on their own leadership&#39;s
-            ambition to pivot to original content by any means necessary. Sony,
-            however, are still partly to blame, as they should&#39;ve never even
-            entertained a live-service project from a studio they had just
-            acquired for their remakes.
+            understandable to solely blame Sony when news of their closure first
+            broke. However, as new information came to light, it&#39;s clear
+            that Bluepoint&#39;s failures were mostly on their own
+            leadership&#39;s ambition to pivot to original content by any means
+            necessary. That said, Sony still take plenty of blame as they
+            should&#39;ve never even entertained a live-service project from a
+            studio they had just acquired for their remakes.
           </Paragraph>
           <Paragraph marginBottom={8}>
             At the very least, the PS5 got 1 great Bluepoint remake with DS.

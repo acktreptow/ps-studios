@@ -92,7 +92,7 @@ function XDevpage(): JSX.Element {
           <Paragraph marginBottom={8}>
             With Sony&#39;s move away from PC though, it makes sense for XDev to
             ship more single-player titles like Kena/Daba, as they&#39;ll stand
-            out even more now. Sony&#39;s refocus on console in turn also helps
+            out even more now. Sony&#39;s refocus on console in turn helps
             placate a hardcore PS5 base that&#39;s becoming increasingly
             disillusioned due to decisions like the live-service push, killing
             discs, etc.

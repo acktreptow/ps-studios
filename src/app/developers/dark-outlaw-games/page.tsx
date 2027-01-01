@@ -68,15 +68,15 @@ function DarkOutlawGamesPage(): JSX.Element {
             DO&#39;s Project Ignite had a single-player campaign that was
             heavily inspired by the recent Doom trilogy&#39;s gameplay and level
             design, but it could also be played in co-op. Ignite had a horde
-            mode too that utilized Blundell&#39;s COD Zombies DNA, and also
-            likely took notes from Deviation&#39;s canceled game, Draconis,
+            mode too that utilized Blundell&#39;s COD Zombies co-op DNA, and
+            also likely took notes from Deviation&#39;s canceled game, Draconis,
             which was a third-person co-op shooter against ooze-like enemies.
           </Paragraph>
           <Paragraph>
             Unfortunately, of the 9 PS Studios closed during the PS5 era,
             DO&#39;s closure is the hardest to analyze due to their brief 1-year
             history, combined with how little Sony mentioned them. Based on the
-            above, though, it&#39;s clear that Sony are now even reluctant to
+            above though, it&#39;s clear that Sony are now even reluctant to
             invest in titles that emphasize co-op modes, let alone live
             services, given how many of these failures they&#39;ve had on PS5,
             and want to cut their losses before a multiplayer project can become
@@ -84,7 +84,7 @@ function DarkOutlawGamesPage(): JSX.Element {
           </Paragraph>
           <Paragraph marginBottom={8}>
             Furthermore, while it&#39;s easy to see why DO were targeted in this
-            economic climate, as they were one of the smallest sunk costs due to
+            economic climate as they were one of the smallest sunk costs due to
             Ignite&#39;s 1-year development, this mistake really dates back to
             Deviation in 2021. Taken as a whole then, DO are still further
             evidence that Sony&#39;s acquisition spree and willingness to pursue

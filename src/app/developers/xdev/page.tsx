@@ -43,28 +43,30 @@ function XDevpage(): JSX.Element {
         Studios offerings on PS5. Concord (Firewalk Studios) is the only
         first-party PS5 game with a 62 on Metacritic, which is the lowest score
         a PS Studios game has received on PS5. In contrast, 3 XDev second-party
-        titles also scored 62 - Destruction AllStars (Lucid Games), Firewall
-        Ultra (First Contact Entertainment), and Lost Soul Aside (Ultizero
-        Games). DSA and Firewall are also now unpurchasable as they&#39;ve had
-        their servers shut down, including any single-player modes, due to
-        inactivity.
+        titles also scored a low of 62 - Destruction AllStars (Lucid Games),
+        Firewall Ultra (First Contact Entertainment), and Lost Soul Aside
+        (Ultizero Games). DSA and Firewall are also now unpurchasable as
+        they&#39;ve had their servers shut down due to inactivity. Furthermore,
+        for gamers who already purchased these titles, all single-player content
+        outside of one offline DSA mode has also been locked out.
       </Paragraph>
       <Paragraph marginBottom={8}>
-        2024 was XDev&#39;s highest yearly output at 4, but there&#39;s only 1
-        for 2026 - Marvel Tōkon: Fighting Souls (Arc System Works), which scored
-        a great 85 on Metacritic. Tōkon also shipped on PC, something XDev will
-        be increasingly known for given what Sony recently announced.
+        2024 was XDev&#39;s highest yearly output at 4, but there was only 1 for
+        2026 - Marvel Tōkon: Fighting Souls (Arc System Works), which scored a
+        great 85 on Metacritic. Tōkon also shipped on PC, something XDev will be
+        increasingly known for given what Sony recently announced.
       </Paragraph>
       <ImageSection flexOnMdScreens={false}>
         <div>
           <SubTitle subtitle="My Analysis & Predictions" />
           <Paragraph>
             As of 2026, XDev are the only PS Studio whose single-player titles
-            can come to PC. For example, Saros (Housemarque) and Ghost of Yōtei
-            (Sucker Punch) will remain PS5 exclusive, even though their
-            predecessors eventually came to PC. This strategy shift is a new
-            opportunity for XDev, as PC players can now only look to them for
-            the single-player titles PS Studios are known for.
+            can come to PC. For example, Ghost of Yōtei (Sucker Punch), Saros
+            (Housemarque), and Wolverine (Insomniac) will remain PS5 exclusive,
+            even though their spiritual predecessors eventually came to PC. This
+            strategy shift is a new opportunity for XDev, as PC players can now
+            only look to them for the single-player titles PS Studios are known
+            for.
           </Paragraph>
           <Paragraph>
             Coincidentally, XDev have also announced 2 titles that showcase
@@ -88,11 +90,12 @@ function XDevpage(): JSX.Element {
             Daba and LSA are the only ones Sony also published.
           </Paragraph>
           <Paragraph marginBottom={8}>
-            With Sony&#39;s move away from PC, though, it makes sense for XDev
-            to ship more single-player titles like Kena/Daba, as they&#39;ll
-            stand out even more now. This also helps placate a hardcore PS5 base
-            that&#39;s becoming increasingly disillusioned with Sony due to
-            decisions like the live-service push, killing discs, etc.
+            With Sony&#39;s move away from PC though, it makes sense for XDev to
+            ship more single-player titles like Kena/Daba, as they&#39;ll stand
+            out even more now. Sony&#39;s refocus on console in turn also helps
+            placate a hardcore PS5 base that&#39;s becoming increasingly
+            disillusioned due to decisions like the live-service push, killing
+            discs, etc.
           </Paragraph>
         </div>
         <div className="md:flex md:flex-col md:items-center">

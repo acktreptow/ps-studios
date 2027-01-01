@@ -48,22 +48,22 @@ function PixelopusPage(): JSX.Element {
         <div>
           <SubTitle subtitle="My Analysis & Predictions" />
           <Paragraph>
-            It&#39;s unsurprising that Sony closed PixelOpus, as their
+            It&#39;s unsurprising that Sony closed PixelOpus as their
             singleplayer DNA clashed with the 2020-23 live-service push. Yet,
             titles like Concord and Fairgames showcase just how bad their
             live-service execution failed, resulting in large gaps between
             first-party releases. Like Japan Studio, which closed in 2021,
-            PixelOpus would be more useful now than in 2023, as their AA titles
+            PixelOpus would be more useful now than in 2023 as their AA titles
             would fill the gaps left by dead live services from other PS
             Studios.
           </Paragraph>
           <Paragraph>
-            However, closing PixelOpus can still be justified. Unlike Japan
-            Studio, their legacy amongst PlayStation fans is non-existent. JS
-            games don&#39;t sell millions, but do provide utility that goes
-            beyond money as they keep the hardcore base engaged. PixelOpus games
-            also don&#39;t sell, but aren&#39;t evangelized as a brand
-            differentiator despite the awards.
+            However, closing PixelOpus can still be justified. Unlike JS, their
+            legacy amongst PlayStation fans is non-existent. JS IPs like
+            Patapon, Everybody&#39;s Golf, and Gravity Rush don&#39;t sell
+            millions, but do provide utility that goes beyond money as they keep
+            the hardcore base engaged. PixelOpus games also don&#39;t sell, but
+            aren&#39;t evangelized as a brand differentiator despite the awards.
           </Paragraph>
           <Paragraph marginBottom={8}>
             PixelOpus&#39;s expensive location also made it harder to keep them

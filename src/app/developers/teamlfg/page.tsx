@@ -39,29 +39,30 @@ function TeamLFGPage(): JSX.Element {
         As part of Bungie, LFG staff worked on Destiny and Halo, but their
         experience also extends to non-shooter live services like League of
         Legends and Roblox. This eclectic history can be seen all over their
-        debut project &#39;Gummy Bears&#39; - a team-based action game inspired
-        by fighters, MOBAs, platformers, and sims. It&#39;s also set in a
-        science-fantasy world, but has a light-hearted, comedic tone to
-        distinguish itself from Destiny.
+        debut project &#39;Gummy Bears&#39; - a team-based action game set in a
+        science-fantasy world inspired by fighters, MOBAs, platformers, and
+        sims.
       </Paragraph>
       <Paragraph marginBottom={8}>
         When Gummy Bears was in internal incubation, playtest reception was more
         positive than Bungie&#39;s Marathon and word spread throughout Sony. So
         in 2024, when Bungie&#39;s financial issues forced Sony to look for ways
-        to extract value, LFG were brought directly into PS Studios where
-        they&#39;d have full control. LFG titles now have no onus to come to
-        Xbox or Nintendo, whereas Bungie is multiplatform.
+        to extract value, LFG were brought directly into PS Studios where Sony
+        would have full control. LFG titles now have no onus to come to Xbox or
+        Nintendo, whereas Bungie are multiplatform.
       </Paragraph>
       <ImageSection flexOnMdScreens={false}>
         <div>
           <SubTitle subtitle="My Analysis & Predictions" />
           <Paragraph>
-            Little has been said about GB, but gameplay details did leak.
-            It&#39;s a team-based PvP MOBA with many modes and classes. GB is
-            also influenced by Smash Bros to differentiate itself from other
-            MOBAs, such as percentage-based damage and falling off stages. To
-            appeal to a younger audience than Destiny, friends can also
-            &#39;express their identity&#39; in a &#39;cozy vibe&#39;.
+            Little has been said about GB, but gameplay info did leak. It&#39;s
+            a team-based PvP MOBA with many modes and classes. GB is also
+            influenced by Smash Bros to differentiate itself from other MOBAs,
+            such as percentage-based damage and falling off stages. To appeal to
+            a younger audience than Destiny/Marathon (initially important when
+            LFG were part of Bungie), GB also has a light-hearted, comedic tone
+            where friends can &#39;express their identity&#39; in a &#39;cozy
+            vibe&#39;.
           </Paragraph>
           <Paragraph>
             Out of Sony&#39;s recent and upcoming live-service titles, GB has a
@@ -78,10 +79,9 @@ function TeamLFGPage(): JSX.Element {
             services, its commercial and/or critical success can still go either
             way. Hopefully, LFG keep their word of many playtests - it&#39;s the
             best barometer of what all segments of the PS5 base think of that
-            specific live-service. Especially if Sony continue
-            charging $40 for their live services instead of adopting a F2P
-            model, where the quality bar can be lower while still getting more
-            hesitant gamers in the door.
+            specific live-service. Especially if Sony continue charging $40 for
+            live services instead of adopting a F2P model, where the quality bar
+            can be lower and still get more hesitant gamers in the door.
           </Paragraph>
         </div>
         <div className="md:flex md:flex-col md:items-center">

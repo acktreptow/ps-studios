@@ -43,8 +43,9 @@ function ValkyrieEntertainmentPage(): JSX.Element {
         and mobile (2022). This free-to-play tower defense shooter was a
         commercial disappointment and only received a 54 on Metacritic, which is
         lower than every PS5 first-party title (Concord is currently the lowest
-        at 62) and even every XDev/second-party title (Destruction AllStars,
-        Firewall Ultra, and Lost Soul Aside also scored 62).
+        at 62) and even every XDev partnership (Destruction AllStars, Firewall
+        Ultra, and Lost Soul Aside are also the lowest second-party titles at
+        62).
       </Paragraph>
       <ImageSection flexOnMdScreens={true}>
         <div>
@@ -62,7 +63,7 @@ function ValkyrieEntertainmentPage(): JSX.Element {
             If you&#39;re looking for your next great first-party PS5 game to
             play, you can safely ignore Valkyrie Entertainment. Especially if
             their unoptimized, bare-bones website is anything to go by, it&#39;s
-            more likely Valkyrie close. Though, that&#39;s also highly unlikely.
+            more likely Valkyrie close. Though that&#39;s also highly unlikely.
           </Paragraph>
         </div>
         <div>

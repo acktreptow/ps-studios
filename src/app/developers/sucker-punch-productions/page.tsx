@@ -29,22 +29,27 @@ function SuckerPunchProductionsPage(): JSX.Element {
       />
       <SubTitle subtitle="History" />
       <Paragraph>
-        Sucker Punch are a Washington-based developer, founded in 1997 to work
-        on the N64 platformer Rocket: Robot on Wheels. Sony were impressed, so
-        they funded SP&#39;s Sly Cooper trilogy for the PS2 and inFamous 1/2 on
-        the PS3. Sony then acquired SP in 2011, just after inFamous 2&#39;s
-        successful launch, and right before its Festival of Blood expansion,
-        which was the fastest-selling digital game on PS3 at the time.
+        Sucker Punch are a Washington-based studio that was founded in 1997 to
+        develop N64 platformer Rocket: Robot on Wheels. Despite poor sales, Sony
+        were impressed with its critical reception, so they funded SP&#39;s Sly
+        Cooper trilogy for the PS2 and inFamous 1/2 on the PS3. These 2 IPs not
+        only improved upon Rocket&#39;s critical reception, but their roughly
+        1-2 million sales per entry were 10-20x what the N64 platformer
+        achieved. It&#39;s therefore not surprising that Sony then acquired SP
+        in 2011, just after inFamous 2&#39;s successful launch, and right before
+        its Festival of Blood expansion, which was the fastest-selling digital
+        game on PS3 at the time.
       </Paragraph>
       <Paragraph marginBottom={8}>
-        After 2 more inFamous titles on PS4, SP then moved on to a new IP -
-        2020&#39;s Ghost of Tsushima. This third-person samurai action-adventure
-        is the PS4&#39;s fastest-selling first-party debut at 2.4 million copies
-        sold in 3 days. Tsushima then got a PS5 Director&#39;s Cut in 2021,
-        which included a well-received, 10-hour story expansion that helped push
+        After 2 more inFamous titles on PS4, including 2014&#39;s inFamous:
+        Second Son which sold 6 million, SP moved on to a new IP - 2020&#39;s
+        Ghost of Tsushima. This third-person samurai action-adventure is the
+        PS4&#39;s fastest-selling first-party debut at 2.4 million copies sold
+        in 3 days. Tsushima then got a PS5 Director&#39;s Cut in 2021, which
+        included a well-received story expansion that helped push
         Tsushima past 13 million copies, making it SP&#39;s best-selling game.
-        It&#39;s therefore not surprising that SP stuck with the IP for their
-        most recent title - PS5&#39;s Ghost of Yōtei.
+        With this continued sales momentum, SP naturally stuck with the IP for
+        their most recent title - PS5&#39;s Ghost of Yōtei.
       </Paragraph>
       <ImageSection flexOnMdScreens={true}>
         <div>

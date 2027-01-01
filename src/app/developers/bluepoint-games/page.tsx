@@ -106,11 +106,11 @@ function BluepointGamesPage(): JSX.Element {
             studio they had just acquired for their remakes.
           </Paragraph>
           <Paragraph marginBottom={8}>
-            At the very least, the PS5 got 1 great Bluepoint remake with DS.
-            However, the train wreck after was so severe that this masterpiece
-            will be more of a footnote in their history. That alone is the
-            biggest indictment of how badly Bluepoint and Sony leadership
-            mismanaged the studio in the PS5 era.
+            At the very least, the PS5 got 1 masterpiece Bluepoint remake.
+            However, the train wreck after was so severe that DS will be more of
+            a footnote in their history. That alone is the biggest indictment of
+            how badly Bluepoint and Sony leadership mismanaged the studio in the
+            PS5 era.
           </Paragraph>
         </div>
         <div className="md:flex md:flex-col md:items-center">

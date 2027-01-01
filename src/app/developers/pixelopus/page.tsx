@@ -28,7 +28,7 @@ function PixelopusPage(): JSX.Element {
         under unique circumstances. In 2012, Thatgamecompany released PS3 indie
         adventure Journey to critical and commercial acclaim. This inspired
         Sony&#39;s Foster City Studio (now San Mateo Studio) to fund small
-        development teams and emulate this success.
+        development teams to try and emulate this success.
       </Paragraph>
       <Paragraph>
         One university they funded was Carnegie Mellon, which they gave PS Vitas
@@ -50,11 +50,12 @@ function PixelopusPage(): JSX.Element {
           <Paragraph>
             It&#39;s unsurprising that Sony closed PixelOpus, as their
             singleplayer DNA clashed with the 2020-23 live-service push. Yet,
-            live-service titles like Concord and Fairgames showcase just how bad
-            their execution failed, resulting in large gaps between first-party
-            releases. Like Japan Studio, which closed in 2021, PixelOpus would
-            be more useful now than in 2023, as their AA titles would fill the
-            gaps left by dead live services from other PS Studios.
+            titles like Concord and Fairgames showcase just how bad their
+            live-service execution failed, resulting in large gaps between
+            first-party releases. Like Japan Studio, which closed in 2021,
+            PixelOpus would be more useful now than in 2023, as their AA titles
+            would fill the gaps left by dead live services from other PS
+            Studios.
           </Paragraph>
           <Paragraph>
             However, closing PixelOpus can still be justified. Unlike Japan

@@ -50,23 +50,26 @@ function ManchesterStudioPage(): JSX.Element {
         <div>
           <SubTitle subtitle="My Analysis & Predictions" />
           <Paragraph>
-            Sony has closed 8 studios since PS5 launched, with MS unsurprisingly
-            closing even earlier (February 2020), as most in Hulst&#39;s
-            position would&#39;ve done the same. By 2020, PSVR was years past
-            its peak in popularity. Therefore, even if CSAR shipped, there was
-            no money to be made from its inevitable low sales.
+            Sony have closed 8 studios since PS5 launched, with MS
+            unsurprisingly closing even earlier (February 2020), as most in
+            Hulst&#39;s position would&#39;ve done the same. By 2020, PSVR was
+            years past its peak in popularity. Therefore, even if CSAR shipped,
+            there was no money to be made from its inevitable low sales.
           </Paragraph>
           <Paragraph>
-            CSAR could&#39;ve moved to PSVR2, but this meant a Feb 2023 release
-            at the earliest. An 8-year cycle for a VR game, by an unproven
-            studio, with a track record of development issues, makes no fiscal
-            sense. Furthermore, PSVR2 wouldn&#39;t have improved sales. Even AAA
-            IPs like Horizon performed so poorly that PS Studios haven&#39;t
-            shipped a PSVR2 title since PSVR2 launched.
+            CSAR could&#39;ve moved to PSVR2, but this meant a February 2023
+            release at the earliest. An 8-year cycle for a VR game by an
+            unproven studio, but who already had a track record of development
+            issues for their debut title, makes no fiscal sense. Furthermore,
+            PSVR2 wouldn&#39;t have improved sales. Even AAA IPs like Horizon
+            performed so poorly that PS Studios haven&#39;t shipped a
+            first-party PSVR2 title since launch (XDev did ship Firewall Ultra,
+            but the online-only second-party game performed so poorly that it
+            had its servers closed and was removed from sale).
           </Paragraph>
           <Paragraph marginBottom={8}>
             It&#39;s a shame when studios close, but the unfortunate reality is
-            that it made sense to shut down MS, and that they were the first PS
+            that it made sense to shut down MS and that they were the first PS
             Studio to fall in the PS5 era. According to a post-closure exposé,
             even former devs recognize it was the logical choice and don&#39;t
             blame Sony.

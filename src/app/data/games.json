@@ -351,6 +351,15 @@
     "metacritic": 73
   },
   {
+    "developer": "San Diego Studio",
+    "name": "MLB The Show 27",
+    "id": "MLB 2027",
+    "genre": "Sports, Baseball",
+    "releaseDate": "2027",
+    "daysBetweenReleases": "N/A",
+    "metacritic": "N/A"
+  },
+  {
     "developer": "Santa Monica Studio",
     "name": "God of War Ragnarök",
     "id": "GOW: R",

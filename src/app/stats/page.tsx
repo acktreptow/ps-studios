@@ -406,6 +406,7 @@ function StatsPage(): JSX.Element {
               <li>Ape Escape: On the Loose (PSP)</li>
               <li>Echochrome (PSP)</li>
               <li>Echoshift (PSP)</li>
+              <li>Freedom Wars (Vita)</li>
               <li>Hot Shots Golf (PS1)</li>
               <li>Hot Shots Golf 2 (PS1)</li>
               <li>Intelligent Qube (PS1)</li>

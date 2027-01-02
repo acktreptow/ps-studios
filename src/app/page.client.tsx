@@ -123,7 +123,7 @@ function HomepageClient(): JSX.Element {
           type="submit"
           className="block mx-auto border font-semibold p-4 mb-8 bg-gradient-to-b from-blue-700 to-playstation text-white rounded-full hover:bg-gradient-to-b hover:from-blue-600 hover:to-playstation hover:font-bold transition-colors duration-200 shadow-md shadow-playstation"
         >
-          Go To Developer
+          Go To Closed Developer
         </button>
       </form>
     </main>

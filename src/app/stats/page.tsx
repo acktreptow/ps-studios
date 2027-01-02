@@ -356,12 +356,13 @@ function StatsPage(): JSX.Element {
             <SubTitle subtitle="PS+ Premium Stats" marginBottom={5} />
           </span>
           <Paragraph>
-            Many PS1, PS2, PS3, and PSP games from PS Studios now have a PS5
-            port that is included with a PS+ Premium subscription or bought à la
-            carte. Although it makes no sense to include them in other pages due
-            to their retro nature, they still provide some interesting facts.
-            So, here they are under their NA title, unless they weren&#39;t
-            initially released in the region, in which case this will be noted.
+            Many PS1, PS2, PS3, and PSP games (and even 1 Vita title!) from PS
+            Studios now have a PS5 port that is included with a PS+ Premium
+            subscription or bought à la carte. Although it makes no sense to
+            include them in other pages due to their retro nature, they still
+            provide some interesting facts. So, here they are under their NA
+            title, unless they weren&#39;t initially released in the region, in
+            which case this will be noted.
           </Paragraph>
           <h3
             className="mb-1 text-gray-800 text-xl font-semibold pb-1 lg:text-xl lg:tracking-wide"
